@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Jordán Sexta Etapa 3D</title>
+<meta name="claude:search" content="Recorrido 3D en primera persona del barrio Jordán Sexta Etapa y alrededores en Ibagué, Tolima, Colombia, construido con datos reales de OpenStreetMap: calles, casas, parques, canchas y negocios en su posición real. Se camina con teclado y ratón o con joystick táctil, con minimapa, brújula, nombre de la calle y del barrio, y vista aérea. Base para un juego de mundo abierto tipo ciudad.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="intro">
+  <div class="card">
+    <p class="kicker">Ibagué · Tolima · Comuna 5</p>
+    <h1>Jordán Sexta Etapa</h1>
+    <p>Más de 2.900 casas y edificios, 560 vías, parques y negocios en su posición real. Incluye la IV, VI, VII y VIII Etapa y los barrios vecinos.</p>
+    <ul>
+      <li><b>PC:</b> haz clic para mirar con el ratón · WASD caminar · Shift correr · Espacio saltar · V vista aérea · M mapa grande</li>
+      <li><b>Celular:</b> joystick para caminar · desliza a la derecha para mirar</li>
+    </ul>
+    <div id="bar"><i></i></div>
+    <p id="load">Cargando el mapa del barrio…</p>
+    <button id="start" disabled>Entrar al barrio</button>
+    <p class="credit">andresc_productions · Datos del mapa © colaboradores de OpenStreetMap (ODbL)</p>
+  </div>
+</div>
+
+<div id="hud">
+  <div id="compass"><div id="strip"></div><i></i></div>
+  <div id="info"><b id="zone">—</b><span id="street">—</span></div>
+  <canvas id="map" width="300" height="300"></canvas>
+  <div id="cross"></div>
+  <div id="tip">Clic para mirar · V vista aérea · M mapa</div>
+</div>
+
+<div id="touch">
+  <div id="stick"><div id="knob"></div></div>
+  <button id="bRun">Correr</button>
+  <button id="bJump">Saltar</button>
+  <button id="bFly">Aérea</button>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

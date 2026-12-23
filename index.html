@@ -12,16 +12,22 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://docs.google.com; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; media-src 'self'; frame-src 'self' https://docs.google.com; form-action 'self' https://docs.google.com; base-uri 'self'; object-src 'none'; manifest-src 'none'; worker-src 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
 
-  <link rel="icon" href="img/marca/favicon.ico" sizes="any">
-  <link rel="icon" href="img/marca/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="img/marca/apple-touch-icon.png">
+  <link rel="icon" href="recursos/img/marca/favicon.ico" sizes="any">
+  <link rel="icon" href="recursos/img/marca/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="recursos/img/marca/apple-touch-icon.png">
 
-  <link rel="stylesheet" href="css/estilos.css?v=20261104a">
-  <link rel="stylesheet" href="css/marca-base.css?v=20261104a">
-  <link rel="stylesheet" href="css/marca.css?v=20261112p">
-  <link rel="stylesheet" href="seguridad/seguridad.css?v=20261004a">
-  <link rel="stylesheet" href="legal/consentimiento.css?v=20261106a">
-  <link rel="stylesheet" href="css/perfil.css?v=2">
+  <link rel="stylesheet" href="recursos/css/estilos.css?v=20261104a">
+  <link rel="stylesheet" href="recursos/css/marca-base.css?v=20261104a">
+  <link rel="stylesheet" href="recursos/css/marca.css?v=20261112p">
+  <link rel="stylesheet" href="recursos/seguridad/seguridad.css?v=20261004a">
+  <link rel="stylesheet" href="recursos/legal/consentimiento.css?v=20261106a">
+  <link rel="stylesheet" href="recursos/css/perfil.css">
+  <link rel="stylesheet" href="recursos/css/juegos.css?v=1">
+  <link rel="stylesheet" href="recursos/css/portafolios.css?v=1">
+<style id="ramas-fila-css">
+.ramas-fila{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;margin:2.2rem 0 0;padding:0}
+.ramas-texto{font:400 1rem/1.4 Inter,sans-serif;color:#6B5A47;margin-right:.4rem;flex-basis:100%}
+</style>
 </head>
 
 <body>
@@ -53,11 +59,12 @@
     <ul class="nav-links">
       <li><a href="#historia" class="nav-link" data-nav="historia">Historia</a></li>
       <li class="nav-dropdown">
-        <button type="button" class="nav-link nav-cats-btn" id="navCatsBtn" aria-haspopup="true" aria-expanded="false">Trabajo <span class="nav-flecha" aria-hidden="true">▾</span></button>
+        <button type="button" class="nav-link nav-cats-btn" id="navCatsBtn" aria-haspopup="true" aria-expanded="false">Portafolios <span class="nav-flecha" aria-hidden="true">▾</span></button>
         <ul class="nav-dropdown-menu" id="navCatsMenu">
-          <li><a href="#work-diseno"><span class="menu-num">01</span>Diseño</a></li>
-          <li><a href="#work-audiovisual"><span class="menu-num">02</span>Audiovisual</a></li>
-          <li><a href="#work-arteplastico"><span class="menu-num">03</span>Arte plástico</a></li>
+          <li><a href="01_Diseno/index.html"><span class="menu-num">01</span>Diseño</a></li>
+          <li><a href="02_Audiovisual/index.html"><span class="menu-num">02</span>Audiovisual</a></li>
+          <li><a href="03_Arte_plastico/index.html"><span class="menu-num">03</span>Arte plástico</a></li>
+          <li><a href="04_Videojuegos_VR_3D/index.html"><span class="menu-num">04</span>Videojuegos, VR y 3D</a></li>
         </ul>
       </li>
       <li><a href="#servicios" class="nav-link" data-nav="servicios">Servicios</a></li>
@@ -65,7 +72,7 @@
     </ul>
     <div class="nav-acciones">
       <span class="nav-reloj"><span class="nav-ciudad">Ibagué</span><span class="nav-clock" id="navClock" aria-label="Hora actual en Colombia">--:-- --</span></span>
-      <a href="tienda.html" class="nav-shop-btn">Tienda</a>
+      
       <button type="button" class="nav-like-badge" id="navLikeBtn" aria-pressed="false" aria-label="Dar me gusta al portafolio">
         <span class="heart">♥</span><span id="navLikeCount">–</span>
       </button>
@@ -81,18 +88,18 @@
       <p class="portada-presenta"><span class="marca-palabra"><b>andresc</b><i class="marca-guion" aria-hidden="true"></i>productions</span> <span>presenta</span></p>
       <h1 class="portada-nombre" id="portadaNombre"><span class="pn-linea"><span>Andrés</span></span><span class="pn-linea"><span>Caicedo</span></span></h1>
       <p class="portada-rol">Artista multimedia<i class="marca-guion" aria-hidden="true"></i></p>
-      <p class="portada-areas">Diseño · Audiovisual · Arte</p>
+      <p class="portada-areas">Diseño · Audiovisual · Arte · Interactivo</p>
       <div class="portada-ctas">
         <a href="#disciplinas" class="m-boton m-boton-lleno">Ver trabajo <span aria-hidden="true">→</span></a>
         <a href="#contact" class="m-boton m-boton-linea">Hablemos <span aria-hidden="true">→</span></a>
-        <a href="docs/Hoja_de_vida_Andres_Caicedo.pdf" class="m-boton m-boton-linea" target="_blank" rel="noopener" download>Hoja de vida <span aria-hidden="true">↓</span></a>
+        <a href="recursos/docs/Hoja_de_vida_Andres_Caicedo.pdf" class="m-boton m-boton-linea" target="_blank" rel="noopener" download>Hoja de vida <span aria-hidden="true">↓</span></a>
       </div>
       <p class="portada-dato">Tecnólogo en Producción Multimedia · SENA · Ibagué, Tolima</p>
     </div>
     <div class="portada-visual" aria-hidden="true">
       <span class="portada-bloque"></span>
       <svg class="portada-cortes" viewBox="0 0 100 100" focusable="false"><path d="M48 -14 L48 0 A36 36 0 0 0 30 67.18"/><path d="M43.49 -13.25 L86.51 113.25"/><path d="M68.4 60 L40 60"/></svg>
-      <img class="portada-cara" src="img/marca/andres_rostro.webp?v=2" alt="" width="900" height="1080" fetchpriority="high">
+      <img class="portada-cara" src="recursos/img/marca/andres_rostro.webp" alt="" width="900" height="1080" fetchpriority="high">
     </div>
     <a href="#historia" class="portada-bajar"><span>Desliza</span><i aria-hidden="true"></i></a>
   </section>
@@ -144,25 +151,24 @@
     </div>
   </section>
 
-  <!-- TRES CAMINOS (índice del trabajo) -->
-  <section id="disciplinas" class="caminos" aria-labelledby="caminosTitulo">
+  <section id="disciplinas" class="caminos caminos-4" aria-labelledby="disciplinasTitulo">
     <header class="m-cabeza" data-reveal>
       <span class="m-etiqueta">trabajo</span>
-      <h2 class="m-titulo" id="caminosTitulo">Tres caminos,<br>un mismo corte.</h2>
+      <h2 class="m-titulo" id="disciplinasTitulo">Cuatro caminos,<br>un mismo corte.</h2>
     </header>
     <div class="caminos-grid">
-      <a href="#work-diseno" class="camino" data-reveal>
-        <span class="camino-foto"><img src="img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-01.jpg" alt="" loading="lazy"></span>
+      <a href="#work-diseno" class="camino" data-reveal data-rama="01_Diseno">
+        <span class="camino-foto"><img src="01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-01.jpg" alt="" loading="lazy"></span>
         <span class="camino-cuerpo">
           <span class="camino-num">01</span>
           <span class="camino-nombre">Diseño</span>
-          <span class="camino-cats">Identidad visual · Publicidad · Informativo · Personajes</span>
+          <span class="camino-cats">Identidad visual · Publicidad · Informativo · Personajes · Producto</span>
           <span class="camino-nivel" style="--nivel:80%"><span class="camino-nivel-texto">Dominio</span></span>
           <span class="camino-ir">Ver trabajo <span aria-hidden="true">→</span></span>
         </span>
       </a>
-      <a href="#work-audiovisual" class="camino" data-reveal>
-        <span class="camino-foto"><img src="img/proyectos.md/Audio%20Visual/Fotografia/3.2.jpg" alt="" loading="lazy"></span>
+      <a href="#work-audiovisual" class="camino" data-reveal data-rama="02_Audiovisual">
+        <span class="camino-foto"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Fotografia/3.2.jpg" alt="" loading="lazy"></span>
         <span class="camino-cuerpo">
           <span class="camino-num">02</span>
           <span class="camino-nombre">Audiovisual</span>
@@ -171,24 +177,60 @@
           <span class="camino-ir">Ver trabajo <span aria-hidden="true">→</span></span>
         </span>
       </a>
-      <a href="#work-arteplastico" class="camino" data-reveal>
-        <span class="camino-foto"><img src="img/proyectos.md/Arteplastico/Pintura/Caballo.jpeg" alt="" loading="lazy"></span>
+      <a href="#work-arteplastico" class="camino" data-reveal data-rama="03_Arte_plastico">
+        <span class="camino-foto"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Pintura/Caballo.jpeg" alt="" loading="lazy"></span>
         <span class="camino-cuerpo">
           <span class="camino-num">03</span>
           <span class="camino-nombre">Arte plástico</span>
-          <span class="camino-cats">Pintura · Escenografía</span>
+          <span class="camino-cats">Pintura · Escenografía · Mural</span>
           <span class="camino-nivel" style="--nivel:55%"><span class="camino-nivel-texto">Dominio</span></span>
           <span class="camino-ir">Ver trabajo <span aria-hidden="true">→</span></span>
         </span>
       </a>
+      <a href="#work-juegos" class="camino" data-reveal data-rama="04_Videojuegos_VR_3D">
+        <span class="camino-foto"><img src="04_Videojuegos_VR_3D/img/juegos/vr.webp" alt="" loading="lazy"></span>
+        <span class="camino-cuerpo">
+          <span class="camino-num">04</span>
+          <span class="camino-nombre">Videojuegos, VR y 3D</span>
+          <span class="camino-cats">Juegos educativos · Museo VR · Mundos 3D · Web</span>
+          <span class="camino-ir">Ver trabajo <span aria-hidden="true">→</span></span>
+        </span>
+      </a>
+    </div>
+  
+    <div class="ramas-fila" data-reveal>
+      <span class="ramas-texto">¿Quieres centrarte en una sola rama? Abre su portafolio completo:</span>
+      <a href="01_Diseno/index.html" class="m-boton m-boton-linea">Diseño <span aria-hidden="true">→</span></a>
+      <a href="02_Audiovisual/index.html" class="m-boton m-boton-linea">Audiovisual <span aria-hidden="true">→</span></a>
+      <a href="03_Arte_plastico/index.html" class="m-boton m-boton-linea">Arte plástico <span aria-hidden="true">→</span></a>
+      <a href="04_Videojuegos_VR_3D/index.html" class="m-boton m-boton-linea">Videojuegos, VR y 3D <span aria-hidden="true">→</span></a>
     </div>
   </section>
 
+
+
+
+
+  <div class="jv" id="juegoVisor" role="dialog" aria-modal="true" aria-labelledby="juegoVisorTitulo" hidden>
+    <div class="jv-barra">
+      <p class="jv-titulo" id="juegoVisorTitulo">Juego<small id="juegoVisorTipo"></small></p>
+      <button type="button" class="jv-btn" data-juego-completa aria-label="Pantalla completa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span>Pantalla completa</span></button>
+      <a class="jv-btn" id="juegoVisorPestana" href="#" target="_blank" rel="noopener" aria-label="Abrir en pestaña nueva"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg><span>Pestaña nueva</span></a>
+      <button type="button" class="jv-btn jv-cerrar" data-juego-cerrar aria-label="Cerrar el juego"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Cerrar</span></button>
+    </div>
+    <div class="jv-zona">
+      <div class="jv-cargando" id="juegoVisorCargando">Cargando<i></i></div>
+      <iframe id="juegoMarco" title="Juego" src="about:blank" allow="fullscreen; autoplay; accelerometer; gyroscope; magnetometer; xr-spatial-tracking; clipboard-write" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <!-- SERVICIOS -->
+  <!-- PERFIL / HOJA DE VIDA -->
   <!-- WORK — DISEÑO -->
   <section id="work-diseno" class="work-page"
     data-title="DISEÑOS"
-    data-bgs="img/Perfil.jpg/Pgn3/Fondolineas1pgn3.webp">
-    <div class="work-bg" style="background-image:url('img/Perfil.jpg/Pgn3/Fondolineas1pgn3.webp')"></div>
+    data-bgs="recursos/img/Perfil.jpg/Pgn3/Fondolineas1pgn3.png">
+    <div class="work-bg" style="background-image:url('recursos/img/Perfil.jpg/Pgn3/Fondolineas1pgn3.png')"></div>
 
     <span class="work-num" aria-hidden="true">01</span>
     <div class="work-left" data-reveal>
@@ -200,6 +242,7 @@
         <div class="work-cta-row">
           <a href="#contact" class="btn-contact">Contactar <span class="arrow">›</span></a>
           <button type="button" class="btn-gallery" data-gallery-btn>Ver galería <span class="arrow">›</span></button>
+          <a href="01_Diseno/index.html" class="btn-contact btn-rama">Portafolio de Diseño <span class="arrow">›</span></a>
         </div>
         <div class="socials">
           <a href="https://mail.google.com/mail/?view=cm&fs=1&to=andrescproductions323%40gmail.com&su=Hola%20Andr%C3%A9s%2C%20tengo%20un%20proyecto%20en%20mente&body=Hola%20Andr%C3%A9s%2C%0A%0AMi%20nombre%20es%20%5Btu%20nombre%5D%20y%20vi%20tu%20portafolio.%20Me%20gustar%C3%ADa%20conversar%20sobre%20un%20proyecto%20que%20tengo%20en%20mente.%0A%0AQuedo%20atento%20a%20tu%20respuesta.%0A%0A%C2%A1Saludos%21" target="_blank" rel="noopener noreferrer" title="Correo" aria-label="Escribir por correo">
@@ -231,25 +274,25 @@
 
     <button type="button" class="featured-photo-big" id="identidadPhotoBig" data-for="IDENTIDAD VISUAL" aria-label="Ver galería de identidad visual">
       <span class="photo-crop">
-        <img src="img/proyectos.md/Diseños/Identidad%20visual/paginas/pagina-01.jpg" alt="Identidad visual destacada" loading="lazy">
+        <img src="01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-01.jpg" alt="Identidad visual destacada" loading="lazy">
       </span>
     </button>
 
     <button type="button" class="featured-photo-big" id="publicitarioPhotoBig" data-for="PUBLICITARIO" aria-label="Ver galería de publicitario">
       <span class="photo-crop">
-        <img src="img/proyectos.md/Dise%C3%B1os/Publicidad/feed_01_diseno.jpg" alt="Post de Instagram: Cada línea tiene una razón" loading="lazy">
+        <img src="01_Diseno/img/proyectos.md/Dise%C3%B1os/Publicidad/feed_01_diseno.jpg" alt="Post de Instagram: Cada línea tiene una razón" loading="lazy">
       </span>
     </button>
 
     <button type="button" class="featured-photo-big" id="informativoPhotoBig" data-for="INFORMATIVO" aria-label="Ver galería de informativo">
       <span class="photo-crop">
-        <img src="img/proyectos.md/Diseños/Informativo/yosena.jpeg" alt="Informativo destacado" loading="lazy">
+        <img src="01_Diseno/img/proyectos.md/Dise%C3%B1os/Informativo/yosena.jpeg" alt="Informativo destacado" loading="lazy">
       </span>
     </button>
 
     <button type="button" class="featured-photo-big" id="personajesDisenoPhotoBig" data-for="PERSONAJES" aria-label="Ver galería de personajes">
       <span class="photo-crop">
-        <img src="img/proyectos.md/Diseños/Personajes/personaje_color.webp" alt="Personajes destacado" loading="lazy">
+        <img src="01_Diseno/media/personajes/personaje_color.webp" alt="Personajes destacado" loading="lazy">
       </span>
     </button>
 
@@ -257,7 +300,7 @@
       <div class="featured-skills-card">
         <button type="button" class="skills-rotator" id="skillsRotator" aria-haspopup="dialog" aria-controls="skillsModal" aria-label="Ver todas las herramientas">
           <span class="skill-icon" id="skillsRotatorIcon">
-            <img src="img/proyectos.md/Diseños/Skills/Illustrator.png" alt="" id="skillsRotatorImg">
+            <img src="01_Diseno/img/proyectos.md/Dise%C3%B1os/Skills/Illustrator.png" alt="" id="skillsRotatorImg">
           </span>
           <span class="skill-name" id="skillsRotatorName">Illustrator</span>
         </button>
@@ -272,31 +315,31 @@
         <div class="skills-tools">
           <a class="skill-tool" href="https://www.adobe.com/products/illustrator.html" target="_blank" rel="noopener noreferrer" title="Adobe Illustrator">
             <span class="skill-icon">
-              <img src="img/proyectos.md/Diseños/Skills/Illustrator.png" alt="Adobe Illustrator" loading="lazy">
+              <img src="01_Diseno/img/proyectos.md/Dise%C3%B1os/Skills/Illustrator.png" alt="Adobe Illustrator" loading="lazy">
             </span>
             <span class="skill-name">Illustrator</span>
           </a>
           <a class="skill-tool" href="https://www.adobe.com/products/photoshop.html" target="_blank" rel="noopener noreferrer" title="Adobe Photoshop">
             <span class="skill-icon">
-              <img src="img/proyectos.md/Diseños/Skills/photoshop.png" alt="Adobe Photoshop" loading="lazy">
+              <img src="01_Diseno/img/proyectos.md/Dise%C3%B1os/Skills/photoshop.png" alt="Adobe Photoshop" loading="lazy">
             </span>
             <span class="skill-name">Photoshop</span>
           </a>
           <a class="skill-tool" href="https://www.figma.com/" target="_blank" rel="noopener noreferrer" title="Figma">
             <span class="skill-icon">
-              <img src="img/proyectos.md/Diseños/Skills/Figma.png" alt="Figma" loading="lazy">
+              <img src="01_Diseno/img/proyectos.md/Dise%C3%B1os/Skills/Figma.png" alt="Figma" loading="lazy">
             </span>
             <span class="skill-name">Figma</span>
           </a>
           <a class="skill-tool" href="https://www.blender.org/" target="_blank" rel="noopener noreferrer" title="Blender">
             <span class="skill-icon">
-              <img src="img/proyectos.md/Diseños/Skills/Blender.png" alt="Blender" loading="lazy">
+              <img src="01_Diseno/img/proyectos.md/Dise%C3%B1os/Skills/Blender.png" alt="Blender" loading="lazy">
             </span>
             <span class="skill-name">Blender</span>
           </a>
           <a class="skill-tool" href="https://www.canva.com/" target="_blank" rel="noopener noreferrer" title="Canva">
             <span class="skill-icon">
-              <img src="img/proyectos.md/Diseños/Skills/canva.png" alt="Canva" loading="lazy">
+              <img src="01_Diseno/img/proyectos.md/Dise%C3%B1os/Skills/canva.png" alt="Canva" loading="lazy">
             </span>
             <span class="skill-name">Canva</span>
           </a>
@@ -314,8 +357,8 @@
   <!-- WORK — AUDIOVISUAL -->
   <section id="work-audiovisual" class="work-page"
     data-title="AUDIOVISUAL"
-    data-bgs="img/Perfil.jpg/Pgn4/Fondolineas1pgn4.webp">
-    <div class="work-bg" style="background-image:url('img/Perfil.jpg/Pgn4/Fondolineas1pgn4.webp')"></div>
+    data-bgs="recursos/img/Perfil.jpg/Pgn4/Fondolineas1pgn4.png">
+    <div class="work-bg" style="background-image:url('recursos/img/Perfil.jpg/Pgn4/Fondolineas1pgn4.png')"></div>
 
     <span class="work-num" aria-hidden="true">02</span>
     <div class="work-left" data-reveal>
@@ -327,6 +370,7 @@
         <div class="work-cta-row">
           <a href="#contact" class="btn-contact">Contactar <span class="arrow">›</span></a>
           <button type="button" class="btn-gallery" data-gallery-btn>Ver galería <span class="arrow">›</span></button>
+          <a href="02_Audiovisual/index.html" class="btn-contact btn-rama">Portafolio de Audiovisual <span class="arrow">›</span></a>
         </div>
         <div class="socials">
           <a href="https://mail.google.com/mail/?view=cm&fs=1&to=andrescproductions323%40gmail.com&su=Hola%20Andr%C3%A9s%2C%20tengo%20un%20proyecto%20en%20mente&body=Hola%20Andr%C3%A9s%2C%0A%0AMi%20nombre%20es%20%5Btu%20nombre%5D%20y%20vi%20tu%20portafolio.%20Me%20gustar%C3%ADa%20conversar%20sobre%20un%20proyecto%20que%20tengo%20en%20mente.%0A%0AQuedo%20atento%20a%20tu%20respuesta.%0A%0A%C2%A1Saludos%21" target="_blank" rel="noopener noreferrer" title="Correo" aria-label="Escribir por correo">
@@ -359,50 +403,50 @@
 
     <button type="button" class="featured-photo-big active" id="fotoPhotoBig" data-for="FOTOGRAFÍA" aria-label="Ver galería de fotografía">
       <span class="photo-crop">
-        <img src="img/proyectos.md/Audio%20Visual/Fotografia/3.2.jpg" alt="Fotografía destacada" loading="lazy">
+        <img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Fotografia/3.2.jpg" alt="Fotografía destacada" loading="lazy">
       </span>
     </button>
 
     <button type="button" class="featured-photo-big" id="videoPhotoBig" data-for="VIDEOS" aria-label="Ver galería de videos">
       <span class="photo-crop">
-        <video src="img/proyectos.md/Audio%20Visual/Videos/Video1.mp4" poster="img/proyectos.md/Audio%20Visual/Videos/posters/Video1.jpg" muted loop playsinline preload="none" aria-label="Video destacado"></video>
+        <video src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Videos/Video1.mp4" poster="02_Audiovisual/img/proyectos.md/Audio%20Visual/Videos/posters/Video1.jpg" muted loop playsinline preload="none" aria-label="Video destacado"></video>
       </span>
     </button>
 
     <button type="button" class="featured-photo-big" id="guionPhotoBig" data-for="GUIÓN" aria-label="Ver el guión">
       <span class="photo-crop">
         <span class="doc-scroll-track doc-scroll-track-mini" aria-hidden="true">
-          <img src="img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-1.jpg" alt="" loading="lazy">
-          <img src="img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-2.jpg" alt="" loading="lazy">
-          <img src="img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-3.jpg" alt="" loading="lazy">
-          <img src="img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-4.jpg" alt="" loading="lazy">
-          <img src="img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-5.jpg" alt="" loading="lazy">
-          <img src="img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-6.jpg" alt="" loading="lazy">
-          <img src="img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-7.jpg" alt="" loading="lazy">
-          <img src="img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-8.jpg" alt="" loading="lazy">
-          <img src="img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-9.jpg" alt="" loading="lazy">
-          <img src="img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-1.jpg" alt="" aria-hidden="true" loading="lazy">
-          <img src="img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-2.jpg" alt="" aria-hidden="true" loading="lazy">
-          <img src="img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-3.jpg" alt="" aria-hidden="true" loading="lazy">
-          <img src="img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-4.jpg" alt="" aria-hidden="true" loading="lazy">
-          <img src="img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-5.jpg" alt="" aria-hidden="true" loading="lazy">
-          <img src="img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-6.jpg" alt="" aria-hidden="true" loading="lazy">
-          <img src="img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-7.jpg" alt="" aria-hidden="true" loading="lazy">
-          <img src="img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-8.jpg" alt="" aria-hidden="true" loading="lazy">
-          <img src="img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-9.jpg" alt="" aria-hidden="true" loading="lazy">
+          <img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-1.jpg" alt="" loading="lazy">
+          <img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-2.jpg" alt="" loading="lazy">
+          <img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-3.jpg" alt="" loading="lazy">
+          <img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-4.jpg" alt="" loading="lazy">
+          <img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-5.jpg" alt="" loading="lazy">
+          <img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-6.jpg" alt="" loading="lazy">
+          <img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-7.jpg" alt="" loading="lazy">
+          <img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-8.jpg" alt="" loading="lazy">
+          <img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-9.jpg" alt="" loading="lazy">
+          <img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-1.jpg" alt="" aria-hidden="true" loading="lazy">
+          <img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-2.jpg" alt="" aria-hidden="true" loading="lazy">
+          <img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-3.jpg" alt="" aria-hidden="true" loading="lazy">
+          <img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-4.jpg" alt="" aria-hidden="true" loading="lazy">
+          <img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-5.jpg" alt="" aria-hidden="true" loading="lazy">
+          <img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-6.jpg" alt="" aria-hidden="true" loading="lazy">
+          <img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-7.jpg" alt="" aria-hidden="true" loading="lazy">
+          <img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-8.jpg" alt="" aria-hidden="true" loading="lazy">
+          <img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-9.jpg" alt="" aria-hidden="true" loading="lazy">
         </span>
       </span>
     </button>
 
     <button type="button" class="featured-photo-big" id="animacionPhotoBig" data-for="ANIMACIÓN" aria-label="Ver galería de animación">
       <span class="photo-crop">
-        <video src="img/proyectos.md/Audio%20Visual/Animación/lava_y_fuego.mp4" poster="img/proyectos.md/Audio%20Visual/Animación/posters/lavayfuego.jpg" muted loop playsinline preload="none" aria-label="Animación destacada: Lava y fuego"></video>
+        <video src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Animaci%C3%B3n/lava_y_fuego.mp4" poster="02_Audiovisual/img/proyectos.md/Audio%20Visual/Animaci%C3%B3n/posters/lavayfuego.jpg" muted loop playsinline preload="none" aria-label="Animación destacada: Lava y fuego"></video>
       </span>
     </button>
 
     <button type="button" class="featured-photo-big" id="motionPhotoBig" data-for="MOTION GRAPHICS" aria-label="Ver galería de motion graphics">
       <span class="photo-crop">
-        <video src="img/proyectos.md/Audio%20Visual/Motion%20Graphics/andresc_motion_v2.mp4" poster="img/proyectos.md/Audio%20Visual/Motion%20Graphics/posters/andresc_motion_v2.jpg" muted loop playsinline preload="none" aria-label="Motion graphic de marca andresc_productions, versión 2"></video>
+        <video src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Motion%20Graphics/andresc_motion_v2.mp4" poster="02_Audiovisual/img/proyectos.md/Audio%20Visual/Motion%20Graphics/posters/andresc_motion_v2.jpg" muted loop playsinline preload="none" aria-label="Motion graphic de marca andresc_productions, versión 2"></video>
       </span>
     </button>
 
@@ -410,7 +454,7 @@
       <div class="featured-skills-card">
         <button type="button" class="skills-rotator" id="skillsRotatorAV" aria-haspopup="dialog" aria-controls="skillsModalAV" aria-label="Ver todas las herramientas">
           <span class="skill-icon" id="skillsRotatorIconAV">
-            <img src="img/proyectos.md/Audio%20Visual/Skills/aftereffects.png" alt="" id="skillsRotatorImgAV">
+            <img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Skills/aftereffects.png" alt="" id="skillsRotatorImgAV">
           </span>
           <span class="skill-name" id="skillsRotatorNameAV">After Effects</span>
         </button>
@@ -424,39 +468,39 @@
         <span class="featured-skills-title">Herramientas</span>
         <div class="skills-tools">
           <a class="skill-tool" href="https://www.adobe.com/products/aftereffects.html" target="_blank" rel="noopener noreferrer" title="Adobe After Effects">
-            <span class="skill-icon"><img src="img/proyectos.md/Audio%20Visual/Skills/aftereffects.png" alt="Adobe After Effects" loading="lazy"></span>
+            <span class="skill-icon"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Skills/aftereffects.png" alt="Adobe After Effects" loading="lazy"></span>
             <span class="skill-name">After Effects</span>
           </a>
           <a class="skill-tool" href="https://www.adobe.com/products/premiere.html" target="_blank" rel="noopener noreferrer" title="Adobe Premiere Pro">
-            <span class="skill-icon"><img src="img/proyectos.md/Audio%20Visual/Skills/premiere.png" alt="Adobe Premiere Pro" loading="lazy"></span>
+            <span class="skill-icon"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Skills/premiere.png" alt="Adobe Premiere Pro" loading="lazy"></span>
             <span class="skill-name">Premiere Pro</span>
           </a>
           <a class="skill-tool" href="https://www.adobe.com/products/audition.html" target="_blank" rel="noopener noreferrer" title="Adobe Audition">
-            <span class="skill-icon"><img src="img/proyectos.md/Audio%20Visual/Skills/audition.png" alt="Adobe Audition" loading="lazy"></span>
+            <span class="skill-icon"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Skills/audition.png" alt="Adobe Audition" loading="lazy"></span>
             <span class="skill-name">Audition</span>
           </a>
           <a class="skill-tool" href="https://www.adobe.com/products/animate.html" target="_blank" rel="noopener noreferrer" title="Adobe Animate">
-            <span class="skill-icon"><img src="img/proyectos.md/Audio%20Visual/Skills/animate.png" alt="Adobe Animate" loading="lazy"></span>
+            <span class="skill-icon"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Skills/animate.png" alt="Adobe Animate" loading="lazy"></span>
             <span class="skill-name">Animate</span>
           </a>
           <a class="skill-tool" href="https://www.adobe.com/products/character-animator.html" target="_blank" rel="noopener noreferrer" title="Adobe Character Animator">
-            <span class="skill-icon"><img src="img/proyectos.md/Audio%20Visual/Skills/charanimator.png" alt="Adobe Character Animator" loading="lazy"></span>
+            <span class="skill-icon"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Skills/charanimator.png" alt="Adobe Character Animator" loading="lazy"></span>
             <span class="skill-name">Character Animator</span>
           </a>
           <a class="skill-tool" href="https://www.adobe.com/products/media-encoder.html" target="_blank" rel="noopener noreferrer" title="Adobe Media Encoder">
-            <span class="skill-icon"><img src="img/proyectos.md/Audio%20Visual/Skills/mediaencoder.png" alt="Adobe Media Encoder" loading="lazy"></span>
+            <span class="skill-icon"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Skills/mediaencoder.png" alt="Adobe Media Encoder" loading="lazy"></span>
             <span class="skill-name">Media Encoder</span>
           </a>
           <a class="skill-tool" href="https://www.blackmagicdesign.com/products/davinciresolve" target="_blank" rel="noopener noreferrer" title="DaVinci Resolve">
-            <span class="skill-icon"><img src="img/proyectos.md/Audio%20Visual/Skills/davinciresolve.png" alt="DaVinci Resolve" loading="lazy"></span>
+            <span class="skill-icon"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Skills/davinciresolve.png" alt="DaVinci Resolve" loading="lazy"></span>
             <span class="skill-name">DaVinci Resolve</span>
           </a>
           <a class="skill-tool" href="https://www.capcut.com/" target="_blank" rel="noopener noreferrer" title="CapCut">
-            <span class="skill-icon"><img src="img/proyectos.md/Audio%20Visual/Skills/capcut.png" alt="CapCut" loading="lazy"></span>
+            <span class="skill-icon"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Skills/capcut.png" alt="CapCut" loading="lazy"></span>
             <span class="skill-name">CapCut</span>
           </a>
           <a class="skill-tool" href="https://www.canva.com/" target="_blank" rel="noopener noreferrer" title="Canva">
-            <span class="skill-icon"><img src="img/proyectos.md/Audio%20Visual/Skills/canva.png" alt="Canva" loading="lazy"></span>
+            <span class="skill-icon"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Skills/canva.png" alt="Canva" loading="lazy"></span>
             <span class="skill-name">Canva</span>
           </a>
         </div>
@@ -473,8 +517,8 @@
   <!-- WORK — ARTE PLÁSTICO -->
   <section id="work-arteplastico" class="work-page"
     data-title="ARTE PLASTICO"
-    data-bgs="img/Perfil.jpg/Pgn5/Fondolineas1pgn5.webp">
-    <div class="work-bg" style="background-image:url('img/Perfil.jpg/Pgn5/Fondolineas1pgn5.webp')"></div>
+    data-bgs="recursos/img/Perfil.jpg/Pgn5/Fondolineas1pgn5.png">
+    <div class="work-bg" style="background-image:url('recursos/img/Perfil.jpg/Pgn5/Fondolineas1pgn5.png')"></div>
 
     <span class="work-num" aria-hidden="true">03</span>
     <div class="work-left" data-reveal>
@@ -486,6 +530,7 @@
         <div class="work-cta-row">
           <a href="#contact" class="btn-contact">Contactar <span class="arrow">›</span></a>
           <button type="button" class="btn-gallery" data-gallery-btn>Ver galería <span class="arrow">›</span></button>
+          <a href="03_Arte_plastico/index.html" class="btn-contact btn-rama">Portafolio de Arte plástico <span class="arrow">›</span></a>
         </div>
         <div class="socials">
           <a href="https://mail.google.com/mail/?view=cm&fs=1&to=andrescproductions323%40gmail.com&su=Hola%20Andr%C3%A9s%2C%20tengo%20un%20proyecto%20en%20mente&body=Hola%20Andr%C3%A9s%2C%0A%0AMi%20nombre%20es%20%5Btu%20nombre%5D%20y%20vi%20tu%20portafolio.%20Me%20gustar%C3%ADa%20conversar%20sobre%20un%20proyecto%20que%20tengo%20en%20mente.%0A%0AQuedo%20atento%20a%20tu%20respuesta.%0A%0A%C2%A1Saludos%21" target="_blank" rel="noopener noreferrer" title="Correo" aria-label="Escribir por correo">
@@ -515,13 +560,13 @@
 
     <button type="button" class="featured-photo-big active" id="pinturaPhotoBig" data-for="PINTURA" aria-label="Ver galería de pintura">
       <span class="photo-crop">
-        <img src="img/proyectos.md/Arteplastico/Pintura/Caballo.jpeg" alt="Pintura destacada: Caballo" loading="lazy">
+        <img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Pintura/Caballo.jpeg" alt="Pintura destacada: Caballo" loading="lazy">
       </span>
     </button>
 
     <button type="button" class="featured-photo-big" id="escenarioPhotoBig" data-for="ESCENARIO" aria-label="Ver galería de escenario">
       <span class="photo-crop">
-        <img src="img/proyectos.md/Arteplastico/Escenario/abuelo.png" alt="Escenario destacado" loading="lazy">
+        <img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Escenario/abuelo.png" alt="Escenario destacado" loading="lazy">
       </span>
     </button>
 
@@ -529,7 +574,7 @@
       <div class="featured-skills-card">
         <button type="button" class="skills-rotator" id="skillsRotatorAP" aria-haspopup="dialog" aria-controls="skillsModalAP" aria-label="Ver todas las herramientas">
           <span class="skill-icon" id="skillsRotatorIconAP">
-            <img src="img/proyectos.md/Arteplastico/Skills/arcilla.png" alt="" id="skillsRotatorImgAP">
+            <img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Skills/arcilla.png" alt="" id="skillsRotatorImgAP">
           </span>
           <span class="skill-name" id="skillsRotatorNameAP">Arcilla</span>
         </button>
@@ -542,19 +587,19 @@
         <span class="featured-skills-title">Herramientas</span>
         <div class="skills-tools">
           <a class="skill-tool" href="https://es.wikipedia.org/wiki/Arcilla" target="_blank" rel="noopener noreferrer" title="Arcilla">
-            <span class="skill-icon"><img src="img/proyectos.md/Arteplastico/Skills/arcilla.png" alt="Arcilla" loading="lazy"></span>
+            <span class="skill-icon"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Skills/arcilla.png" alt="Arcilla" loading="lazy"></span>
             <span class="skill-name">Arcilla</span>
           </a>
           <a class="skill-tool" href="https://es.wikipedia.org/wiki/Carboncillo_(arte)" target="_blank" rel="noopener noreferrer" title="Carboncillo">
-            <span class="skill-icon"><img src="img/proyectos.md/Arteplastico/Skills/carboncillo.png" alt="Carboncillo" loading="lazy"></span>
+            <span class="skill-icon"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Skills/carboncillo.png" alt="Carboncillo" loading="lazy"></span>
             <span class="skill-name">Carboncillo</span>
           </a>
           <a class="skill-tool" href="https://es.wikipedia.org/wiki/Pintura_al_%C3%B3leo" target="_blank" rel="noopener noreferrer" title="Óleo">
-            <span class="skill-icon"><img src="img/proyectos.md/Arteplastico/Skills/oleo.png" alt="Óleo" loading="lazy"></span>
+            <span class="skill-icon"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Skills/oleo.png" alt="Óleo" loading="lazy"></span>
             <span class="skill-name">Óleo</span>
           </a>
           <a class="skill-tool" href="https://ibispaint.com/" target="_blank" rel="noopener noreferrer" title="ibisPaint">
-            <span class="skill-icon"><img src="img/proyectos.md/Arteplastico/Skills/ibispaint.png" alt="ibisPaint" loading="lazy"></span>
+            <span class="skill-icon"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Skills/ibispaint.png" alt="ibisPaint" loading="lazy"></span>
             <span class="skill-name">ibisPaint</span>
           </a>
         </div>
@@ -567,6 +612,97 @@
       <button class="nav-arrow nav-next" aria-label="Categoría siguiente">›</button>
     </div>
   </section>
+
+
+  <!-- TRABAJO 04 · JUEGOS INTERACTIVOS -->
+  <section id="work-juegos" class="juegos" aria-labelledby="juegosTitulo">
+    <header class="m-cabeza" data-reveal>
+      <span class="m-etiqueta">trabajo 04</span>
+      <h2 class="m-titulo" id="juegosTitulo">Juegos<br>interactivos.</h2>
+      <p class="rama-link-juegos"><a href="04_Videojuegos_VR_3D/index.html" class="btn-contact btn-rama">Portafolio de Videojuegos, VR y 3D <span class="arrow">›</span></a></p>
+      <p class="juegos-intro">Juegos educativos y experiencias que diseñé y programé. Puedes jugarlos aquí mismo, sin instalar nada.</p>
+    </header>
+    <div class="juegos-grid">
+      <article class="juego" data-reveal>
+        <button type="button" class="juego-portada" data-juego="04_Videojuegos_VR_3D/juegos/arteisla/index.html" data-id="arteisla" data-titulo="ArteIsla" data-tipo="Arte e historia del arte" aria-label="Jugar ArteIsla">
+          <img src="04_Videojuegos_VR_3D/img/juegos/arteisla.webp" alt="Mapa de islas de ArteIsla" loading="lazy" width="1200" height="750">
+          <span class="juego-play"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg> Jugar</span>
+        </button>
+        <div class="juego-cuerpo">
+          <span class="juego-meta"><span class="juego-num">01</span>Arte e historia del arte</span>
+          <h3 class="juego-nombre">ArteIsla</h3>
+          <p class="juego-desc">Aprende arte e historia del arte isla por isla: 110 niveles con teoría, retos de dibujo y juegos como ahorcado, memoria y detective.</p>
+          <ul class="juego-tags"><li>110 niveles</li><li>Retos de dibujo</li><li>3 dificultades</li></ul>
+          <div class="juego-acciones">
+            <button type="button" class="m-boton m-boton-lleno" data-juego="04_Videojuegos_VR_3D/juegos/arteisla/index.html" data-id="arteisla" data-titulo="ArteIsla" data-tipo="Arte e historia del arte">Jugar aquí <span aria-hidden="true">→</span></button>
+            <a href="04_Videojuegos_VR_3D/juegos/arteisla/index.html" class="m-boton m-boton-linea" target="_blank" rel="noopener">Abrir en pestaña nueva <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="juego" data-reveal>
+        <button type="button" class="juego-portada" data-juego="04_Videojuegos_VR_3D/juegos/saber11/index.html" data-id="saber11" data-titulo="Archipiélago Saber 11" data-tipo="Saber 11 · ICFES" aria-label="Jugar Archipiélago Saber 11">
+          <img src="04_Videojuegos_VR_3D/img/juegos/saber.webp" alt="Pantalla de inicio de Archipiélago Saber 11" loading="lazy" width="1200" height="750">
+          <span class="juego-play"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg> Jugar</span>
+        </button>
+        <div class="juego-cuerpo">
+          <span class="juego-meta"><span class="juego-num">02</span>Saber 11 · ICFES</span>
+          <h3 class="juego-nombre">Archipiélago Saber 11</h3>
+          <p class="juego-desc">Practica para el examen Saber 11 unos minutos al día: 5 islas, una por prueba, 1.000 niveles y simulacros con puntaje de 0 a 500.</p>
+          <ul class="juego-tags"><li>5 islas</li><li>1.000 niveles</li><li>Simulacros</li></ul>
+          <div class="juego-acciones">
+            <button type="button" class="m-boton m-boton-lleno" data-juego="04_Videojuegos_VR_3D/juegos/saber11/index.html" data-id="saber11" data-titulo="Archipiélago Saber 11" data-tipo="Saber 11 · ICFES">Jugar aquí <span aria-hidden="true">→</span></button>
+            <a href="04_Videojuegos_VR_3D/juegos/saber11/index.html" class="m-boton m-boton-linea" target="_blank" rel="noopener">Abrir en pestaña nueva <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="juego" data-reveal>
+        <button type="button" class="juego-portada" data-juego="04_Videojuegos_VR_3D/juegos/isla-heidy/index.html" data-id="isla-heidy" data-titulo="Isla de Heidy de repaso" data-tipo="Inglés · A1 a B1" aria-label="Jugar Isla de Heidy de repaso">
+          <img src="04_Videojuegos_VR_3D/img/juegos/heidy.webp" alt="Mapa de islas de Isla de Heidy de repaso" loading="lazy" width="1200" height="750">
+          <span class="juego-play"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg> Jugar</span>
+        </button>
+        <div class="juego-cuerpo">
+          <span class="juego-meta"><span class="juego-num">03</span>Inglés · A1 a B1</span>
+          <h3 class="juego-nombre">Isla de Heidy de repaso</h3>
+          <p class="juego-desc">Repasa inglés por islas del Marco Común Europeo: temas con 10 niveles, guías con narración, exámenes y racha diaria.</p>
+          <ul class="juego-tags"><li>56 temas</li><li>Guías narradas</li><li>Exámenes</li></ul>
+          <div class="juego-acciones">
+            <button type="button" class="m-boton m-boton-lleno" data-juego="04_Videojuegos_VR_3D/juegos/isla-heidy/index.html" data-id="isla-heidy" data-titulo="Isla de Heidy de repaso" data-tipo="Inglés · A1 a B1">Jugar aquí <span aria-hidden="true">→</span></button>
+            <a href="04_Videojuegos_VR_3D/juegos/isla-heidy/index.html" class="m-boton m-boton-linea" target="_blank" rel="noopener">Abrir en pestaña nueva <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="juego" data-reveal>
+        <button type="button" class="juego-portada" data-juego="04_Videojuegos_VR_3D/juegos/exploracion-vr/index.html" data-id="exploracion-vr" data-titulo="Exploración VR" data-tipo="Experiencia 3D · VR" aria-label="Jugar Exploración VR">
+          <img src="04_Videojuegos_VR_3D/img/juegos/vr.webp" alt="Escenario del museo de Exploración VR" loading="lazy" width="1200" height="750">
+          <span class="juego-play"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg> Jugar</span>
+        </button>
+        <div class="juego-cuerpo">
+          <span class="juego-meta"><span class="juego-num">04</span>Experiencia 3D · VR</span>
+          <h3 class="juego-nombre">Exploración VR</h3>
+          <p class="juego-desc">Recorre mi museo en 3D: una sala central con escenario y tres salas con mi trabajo. En el celular funciona con giroscopio y gafas VR.</p>
+          <ul class="juego-tags"><li>Celular en horizontal</li><li>Gafas VR</li><li>Mouse y teclado</li></ul>
+          <div class="juego-acciones">
+            <button type="button" class="m-boton m-boton-lleno" data-juego="04_Videojuegos_VR_3D/juegos/exploracion-vr/index.html" data-id="exploracion-vr" data-titulo="Exploración VR" data-tipo="Experiencia 3D · VR">Jugar aquí <span aria-hidden="true">→</span></button>
+            <a href="04_Videojuegos_VR_3D/juegos/exploracion-vr/index.html" class="m-boton m-boton-linea" target="_blank" rel="noopener">Abrir en pestaña nueva <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="juegos-nota">Tu avance se guarda solo en este navegador. Exploración VR pesa unos 33 MB, así que puede tardar unos segundos en cargar; en el celular se ve mejor en horizontal.</p>
+  </section>
+
+  <div class="jv" id="juegoVisor" role="dialog" aria-modal="true" aria-labelledby="juegoVisorTitulo" hidden>
+    <div class="jv-barra">
+      <p class="jv-titulo" id="juegoVisorTitulo">Juego<small id="juegoVisorTipo"></small></p>
+      <button type="button" class="jv-btn" data-juego-completa aria-label="Pantalla completa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span>Pantalla completa</span></button>
+      <a class="jv-btn" id="juegoVisorPestana" href="#" target="_blank" rel="noopener" aria-label="Abrir en pestaña nueva"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg><span>Pestaña nueva</span></a>
+      <button type="button" class="jv-btn jv-cerrar" data-juego-cerrar aria-label="Cerrar el juego"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Cerrar</span></button>
+    </div>
+    <div class="jv-zona">
+      <div class="jv-cargando" id="juegoVisorCargando">Cargando<i></i></div>
+      <iframe id="juegoMarco" title="Juego" src="about:blank" allow="fullscreen; autoplay; accelerometer; gyroscope; magnetometer; xr-spatial-tracking; clipboard-write" allowfullscreen></iframe>
+    </div>
+  </div>
 
   <!-- SERVICIOS -->
   <!-- PERFIL / HOJA DE VIDA -->
@@ -590,12 +726,12 @@
       <article class="servicio" data-reveal>
         <span class="servicio-num">Destacado</span>
         <h3 class="servicio-nombre">Proyectos</h3>
-        <ul class="servicio-lista"><li>Mural para la I. E. Técnica La Sagrada Familia</li><li>Identidad y marketing para PitStop Greek</li><li>Colaboraciones con Sweet Cookies</li><li>Colaboraciones con Pa’ Guapa yo</li><li>Premiere · After Effects · Photoshop · Illustrator · Lightroom · Blender · Figma · Canva · IA</li></ul>
+        <ul class="servicio-lista"><li>Identidad, fotos de producto, web y motion para PitStop Greek</li><li>Juegos educativos: ArteIsla, Saber 11, Isla de Heidy, Ciencia en Juego</li><li>Museo «Exploración VR» y mundos 3D</li><li>Mural para la I. E. Técnica La Sagrada Familia</li><li>Colaboraciones con Pa’ Guapa yo</li></ul>
       </article>
     </div>
     <div class="servicios-cta" data-reveal>
-      <a href="docs/Hoja_de_vida_Andres_Caicedo.pdf" class="m-boton m-boton-lleno" target="_blank" rel="noopener" download>Descargar hoja de vida (PDF) <span aria-hidden="true">↓</span></a>
-      <a href="docs/Hoja_de_vida_Andres_Caicedo_artista_digital.pdf" class="m-boton m-boton-linea" target="_blank" rel="noopener" download>Hoja de vida con portafolio (PDF) <span aria-hidden="true">↓</span></a>
+      <a href="recursos/docs/Hoja_de_vida_Andres_Caicedo.pdf" class="m-boton m-boton-lleno" target="_blank" rel="noopener" download>Descargar hoja de vida (PDF) <span aria-hidden="true">↓</span></a>
+      <a href="recursos/docs/Hoja_de_vida_Andres_Caicedo_artista_digital.pdf" class="m-boton m-boton-linea" target="_blank" rel="noopener" download>Hoja de vida con portafolio (PDF) <span aria-hidden="true">↓</span></a>
     </div>
   </section>
 
@@ -620,10 +756,14 @@
         <h3 class="servicio-nombre">Arte</h3>
         <ul class="servicio-lista"><li>Pintura por encargo</li><li>Escenografía</li><li>Obras para tu espacio</li></ul>
       </article>
+      <article class="servicio" data-reveal>
+        <span class="servicio-num">04</span>
+        <h3 class="servicio-nombre">Interactivo</h3>
+        <ul class="servicio-lista"><li>Juegos educativos</li><li>Recorridos 3D y VR</li><li>Sitios web y tiendas</li></ul>
+      </article>
     </div>
     <div class="servicios-cta" data-reveal>
       <a href="#contact" class="m-boton m-boton-lleno">Cotizar un proyecto <span aria-hidden="true">→</span></a>
-      <a href="tienda.html" class="m-boton m-boton-linea">Ver obras en venta <span aria-hidden="true">→</span></a>
     </div>
   </section>
 
@@ -674,7 +814,7 @@
       </div>
       <label class="autorizacion form-privacy" for="autorizaContacto">
         <input type="checkbox" id="autorizaContacto" data-autorizacion required>
-        <span>Autorizo a Andrés Caicedo a usar mi nombre, correo y mensaje para responder esta solicitud, según la <a href="privacidad.html">política de privacidad</a> (Ley 1581 de 2012).</span>
+        <span>Autorizo a Andrés Caicedo a usar mi nombre, correo y mensaje para responder esta solicitud, según la <a href="recursos/privacidad.html">política de privacidad</a> (Ley 1581 de 2012).</span>
       </label>
       <button type="submit">Enviar mensaje</button>
       <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
@@ -716,7 +856,7 @@
         </div>
         <label class="autorizacion form-privacy" for="autorizaComentario">
           <input type="checkbox" id="autorizaComentario" data-autorizacion required>
-          <span>Entiendo que mi nombre y mi comentario serán públicos y autorizo su publicación según la <a href="privacidad.html">política de privacidad</a> y los <a href="terminos.html">términos de uso</a>.</span>
+          <span>Entiendo que mi nombre y mi comentario serán públicos y autorizo su publicación según la <a href="recursos/privacidad.html">política de privacidad</a> y los <a href="recursos/terminos.html">términos de uso</a>.</span>
         </label>
         <button type="submit">Publicar comentario</button>
         <p class="form-status" id="commentStatus" role="status" aria-live="polite"></p>
@@ -734,26 +874,23 @@
     <div class="pie-arriba">
       <a href="#home" class="pie-logo" aria-label="andresc_productions: volver al inicio">
         <svg class="pie-iso" aria-hidden="true" focusable="false"><use href="#m-iso"/></svg>
-        <span class="pie-letras"><span class="marca-palabra"><b>andresc</b><i class="marca-guion" aria-hidden="true"></i>productions</span><span class="pie-lema">Diseño · Audiovisual · Arte</span></span>
+        <span class="pie-letras"><span class="marca-palabra"><b>andresc</b><i class="marca-guion" aria-hidden="true"></i>productions</span><span class="pie-lema">Diseño · Audiovisual · Arte · Interactivo</span></span>
       </a>
       <div class="pie-columnas">
         <div class="pie-col">
           <span class="pie-titulo">Navegar</span>
-          <a href="#historia">Historia</a><a href="#disciplinas">Trabajo</a><a href="#servicios">Servicios</a><a href="#contact">Contacto</a>
+          <a href="#historia">Historia</a><a href="#disciplinas">Portafolios</a><a href="#servicios">Servicios</a><a href="#contact">Contacto</a>
         </div>
-        <div class="pie-col">
-          <span class="pie-titulo">Sala de ventas</span>
-          <a href="tienda.html">Tienda</a><a href="terminos.html">Términos y condiciones</a>
-        </div>
+        
         <div class="pie-col">
           <span class="pie-titulo">Redes</span>
           <a href="https://www.instagram.com/andresc_productions" target="_blank" rel="noopener noreferrer">Instagram</a>
-          <a href="https://wa.me/573227379954" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-          <a href="mailto:andrescproductions323@gmail.com">Correo</a>
+          <a href="https://wa.me/573227379954" target="_blank" rel="noopener noreferrer">WhatsApp empresa</a><a href="https://wa.me/573232539670" target="_blank" rel="noopener noreferrer">WhatsApp personal</a>
+          <a href="mailto:andrescproductions323@gmail.com">Correo empresa</a><a href="mailto:andresmcg09@gmail.com">Correo personal</a>
         </div>
         <div class="pie-col">
           <span class="pie-titulo">Legal</span>
-          <a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a><a href="aviso-legal.html">Aviso legal</a><a href="https://www.sic.gov.co" target="_blank" rel="noopener noreferrer">SIC · Protección al consumidor</a><a href="#" data-abrir-cookies>Preferencias de cookies</a>
+          <a href="recursos/privacidad.html">Privacidad</a><a href="recursos/cookies.html">Cookies</a><a href="recursos/aviso-legal.html">Aviso legal</a><a href="recursos/terminos.html">Términos y condiciones</a><a href="https://www.sic.gov.co" target="_blank" rel="noopener noreferrer">SIC · Protección al consumidor</a><a href="#" data-abrir-cookies>Preferencias de cookies</a>
         </div>
       </div>
     </div>
@@ -788,87 +925,84 @@
       <button type="button" class="nav-arrow gallery-scroll-prev" aria-label="Desplazar a la izquierda">‹</button>
       <div class="gallery-track" id="galleryTrack">
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Audio%20Visual/Fotografia/Principal.jpg" alt="Fotografía 1" loading="lazy"></span>
+          <span class="frame-photo"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Fotografia/Principal.jpg" alt="Fotografía 1" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Audio%20Visual/Fotografia/1.1.jpg" alt="Fotografía 2" loading="lazy"></span>
+          <span class="frame-photo"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Fotografia/1.1.jpg" alt="Fotografía 2" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Audio%20Visual/Fotografia/1.2.jpg" alt="Fotografía 3" loading="lazy"></span>
+          <span class="frame-photo"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Fotografia/1.2.jpg" alt="Fotografía 3" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Audio%20Visual/Fotografia/1.3.jpg" alt="Fotografía 4" loading="lazy"></span>
+          <span class="frame-photo"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Fotografia/1.3.jpg" alt="Fotografía 4" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Audio%20Visual/Fotografia/1.4.jpg" alt="Fotografía 5" loading="lazy"></span>
+          <span class="frame-photo"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Fotografia/1.4.jpg" alt="Fotografía 5" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Audio%20Visual/Fotografia/2.1.jpg" alt="Fotografía 6" loading="lazy"></span>
+          <span class="frame-photo"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Fotografia/2.1.jpg" alt="Fotografía 6" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Audio%20Visual/Fotografia/2.2.jpg" alt="Fotografía 7" loading="lazy"></span>
+          <span class="frame-photo"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Fotografia/2.2.jpg" alt="Fotografía 7" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Audio%20Visual/Fotografia/3.2.jpg" alt="Fotografía 8" loading="lazy"></span>
+          <span class="frame-photo"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Fotografia/3.2.jpg" alt="Fotografía 8" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Audio%20Visual/Fotografia/3.3.jpg" alt="Fotografía 9" loading="lazy"></span>
+          <span class="frame-photo"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Fotografia/3.3.jpg" alt="Fotografía 9" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Audio%20Visual/Fotografia/3.6.jpg" alt="Fotografía 10" loading="lazy"></span>
+          <span class="frame-photo"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Fotografia/3.6.jpg" alt="Fotografía 10" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Audio%20Visual/Fotografia/3.8.jpg" alt="Fotografía 11" loading="lazy"></span>
+          <span class="frame-photo"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Fotografia/3.8.jpg" alt="Fotografía 11" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Audio%20Visual/Fotografia/4.1.jpg" alt="Fotografía 12" loading="lazy"></span>
+          <span class="frame-photo"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Fotografia/4.1.jpg" alt="Fotografía 12" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Audio%20Visual/Fotografia/4.2.jpg" alt="Fotografía 13" loading="lazy"></span>
+          <span class="frame-photo"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Fotografia/4.2.jpg" alt="Fotografía 13" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Audio%20Visual/Fotografia/5.1.jpg" alt="Fotografía 14" loading="lazy"></span>
+          <span class="frame-photo"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Fotografia/5.1.jpg" alt="Fotografía 14" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Audio%20Visual/Fotografia/5.2.jpg" alt="Fotografía 15" loading="lazy"></span>
+          <span class="frame-photo"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Fotografia/5.2.jpg" alt="Fotografía 15" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Audio%20Visual/Fotografia/5.3.jpg" alt="Fotografía 16" loading="lazy"></span>
+          <span class="frame-photo"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Fotografia/5.3.jpg" alt="Fotografía 16" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Audio%20Visual/Fotografia/5.4.jpg" alt="Fotografía 17" loading="lazy"></span>
+          <span class="frame-photo"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Fotografia/5.4.jpg" alt="Fotografía 17" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Audio%20Visual/Fotografia/alejotunel.jpeg" alt="Fotografía 18" loading="lazy"></span>
+          <span class="frame-photo"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Fotografia/alejotunel.jpeg" alt="Fotografía 18" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Audio%20Visual/Fotografia/byn.jpeg" alt="Fotografía 19" loading="lazy"></span>
+          <span class="frame-photo"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Fotografia/byn.jpeg" alt="Fotografía 19" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Audio%20Visual/Fotografia/pajaro2.jpeg" alt="Fotografía 20" loading="lazy"></span>
-        </button>
-        <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Audio%20Visual/Fotografia/tarro_galletas.jpg" alt="Fotografía 21" loading="lazy"></span>
+          <span class="frame-photo"><img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Fotografia/pajaro2.jpeg" alt="Fotografía 20" loading="lazy"></span>
         </button>
       </div>
 
       <!-- VIDEOS -->
       <div class="gallery-track gallery-track-videos" id="galleryTrackVideos" hidden>
-        <button type="button" class="gallery-item gallery-item-video" data-video-src="img/proyectos.md/Audio%20Visual/Videos/Video1.mp4">
+        <button type="button" class="gallery-item gallery-item-video" data-video-src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Videos/Video1.mp4">
           <span class="frame-video">
-            <video class="preview-video" src="img/proyectos.md/Audio%20Visual/Videos/Video1.mp4" poster="img/proyectos.md/Audio%20Visual/Videos/posters/Video1.jpg" preload="none" muted loop playsinline data-auto aria-label="Video 1"></video>
+            <video class="preview-video" src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Videos/Video1.mp4" poster="02_Audiovisual/img/proyectos.md/Audio%20Visual/Videos/posters/Video1.jpg" preload="none" muted loop playsinline data-auto aria-label="Video 1"></video>
             <span class="video-play-icon" aria-hidden="true">▶</span>
           </span>
         </button>
-        <button type="button" class="gallery-item gallery-item-video" data-video-src="img/proyectos.md/Audio%20Visual/Videos/Video2.mp4">
+        <button type="button" class="gallery-item gallery-item-video" data-video-src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Videos/Video2.mp4">
           <span class="frame-video">
-            <video class="preview-video" src="img/proyectos.md/Audio%20Visual/Videos/Video2.mp4" poster="img/proyectos.md/Audio%20Visual/Videos/posters/Video2.jpg" preload="none" muted loop playsinline data-auto aria-label="Video 2"></video>
+            <video class="preview-video" src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Videos/Video2.mp4" poster="02_Audiovisual/img/proyectos.md/Audio%20Visual/Videos/posters/Video2.jpg" preload="none" muted loop playsinline data-auto aria-label="Video 2"></video>
             <span class="video-play-icon" aria-hidden="true">▶</span>
           </span>
         </button>
-        <button type="button" class="gallery-item gallery-item-video" data-video-src="img/proyectos.md/Audio%20Visual/Videos/bosque.mp4">
+        <button type="button" class="gallery-item gallery-item-video" data-video-src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Videos/bosque.mp4">
           <span class="frame-video">
-            <video class="preview-video" src="img/proyectos.md/Audio%20Visual/Videos/bosque.mp4" poster="img/proyectos.md/Audio%20Visual/Videos/posters/bosque.jpg" preload="none" muted loop playsinline data-auto aria-label="Video 3"></video>
+            <video class="preview-video" src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Videos/bosque.mp4" poster="02_Audiovisual/img/proyectos.md/Audio%20Visual/Videos/posters/bosque.jpg" preload="none" muted loop playsinline data-auto aria-label="Video 3"></video>
             <span class="video-play-icon" aria-hidden="true">▶</span>
           </span>
         </button>
@@ -878,10 +1012,10 @@
       <div class="gallery-track gallery-track-guion" id="galleryTrackGuion" hidden>
         <button type="button" class="gallery-item gallery-item-video gallery-item-document"
           aria-label="Ver el guión completo"
-          data-doc-pdf="img/proyectos.md/Audio%20Visual/Gui%C3%B3n/guion_ads.pdf"
-          data-doc-pages='["img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-1.jpg","img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-2.jpg","img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-3.jpg","img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-4.jpg","img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-5.jpg","img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-6.jpg","img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-7.jpg","img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-8.jpg","img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-9.jpg"]'>
+          data-doc-pdf="02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/guion_ads.pdf"
+          data-doc-pages='["02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-1.jpg","02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-2.jpg","02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-3.jpg","02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-4.jpg","02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-5.jpg","02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-6.jpg","02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-7.jpg","02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-8.jpg","02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-9.jpg"]'>
           <span class="frame-video">
-            <img src="img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-1.jpg" alt="Guión: portada" loading="lazy">
+            <img src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Gui%C3%B3n/paginas/pagina-1.jpg" alt="Guión: portada" loading="lazy">
             <span class="video-play-icon" aria-hidden="true">▶</span>
           </span>
         </button>
@@ -889,15 +1023,15 @@
 
       <!-- ANIMACIÓN -->
       <div class="gallery-track gallery-track-animacion" id="galleryTrackAnimacion" hidden>
-        <button type="button" class="gallery-item gallery-item-video" data-video-src="img/proyectos.md/Audio%20Visual/Animación/cocacola.mp4">
+        <button type="button" class="gallery-item gallery-item-video" data-video-src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Animaci%C3%B3n/cocacola.mp4">
           <span class="frame-video">
-            <video class="preview-video" src="img/proyectos.md/Audio%20Visual/Animación/cocacola.mp4" poster="img/proyectos.md/Audio%20Visual/Animación/posters/cocacola.jpg" preload="none" muted loop playsinline data-auto aria-label="Animación 1"></video>
+            <video class="preview-video" src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Animaci%C3%B3n/cocacola.mp4" poster="02_Audiovisual/img/proyectos.md/Audio%20Visual/Animaci%C3%B3n/posters/cocacola.jpg" preload="none" muted loop playsinline data-auto aria-label="Animación 1"></video>
             <span class="video-play-icon" aria-hidden="true">▶</span>
           </span>
         </button>
-        <button type="button" class="gallery-item gallery-item-video" data-video-src="img/proyectos.md/Audio%20Visual/Animación/lava_y_fuego.mp4">
+        <button type="button" class="gallery-item gallery-item-video" data-video-src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Animaci%C3%B3n/lava_y_fuego.mp4">
           <span class="frame-video">
-            <video class="preview-video" src="img/proyectos.md/Audio%20Visual/Animación/lava_y_fuego.mp4" poster="img/proyectos.md/Audio%20Visual/Animación/posters/lavayfuego.jpg" preload="none" muted loop playsinline data-auto aria-label="Animación 2"></video>
+            <video class="preview-video" src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Animaci%C3%B3n/lava_y_fuego.mp4" poster="02_Audiovisual/img/proyectos.md/Audio%20Visual/Animaci%C3%B3n/posters/lavayfuego.jpg" preload="none" muted loop playsinline data-auto aria-label="Animación 2"></video>
             <span class="video-play-icon" aria-hidden="true">▶</span>
           </span>
         </button>
@@ -906,95 +1040,95 @@
       <!-- MOTION GRAPHICS -->
       <div class="gallery-track gallery-track-motion" id="galleryTrackMotion" hidden>
         <!-- PitStop Greek · motion graphics (cliente) -->
-        <button type="button" class="gallery-item gallery-item-video gallery-item-vertical" data-video-src="img/pitstop_greek/motion/pitstop_motion_f1_haz_tu_parada.mp4">
+        <button type="button" class="gallery-item gallery-item-video gallery-item-vertical" data-video-src="02_Audiovisual/img/pitstop_greek/motion/pitstop_motion_f1_haz_tu_parada.mp4">
           <span class="frame-video">
-            <video class="preview-video" src="img/pitstop_greek/motion/pitstop_motion_f1_haz_tu_parada.mp4" poster="img/pitstop_greek/motion/posters/pitstop_motion_f1_haz_tu_parada.jpg" preload="none" muted loop playsinline data-auto aria-label="PitStop Greek: motion graphic de Fórmula 1 «Haz tu parada»"></video>
+            <video class="preview-video" src="02_Audiovisual/img/pitstop_greek/motion/pitstop_motion_f1_haz_tu_parada.mp4" poster="02_Audiovisual/img/pitstop_greek/motion/posters/pitstop_motion_f1_haz_tu_parada.jpg" preload="none" muted loop playsinline data-auto aria-label="PitStop Greek: motion graphic de Fórmula 1 «Haz tu parada»"></video>
             <span class="video-tag" aria-hidden="true">PitStop Greek</span>
             <span class="video-play-icon" aria-hidden="true">▶</span>
           </span>
         </button>
-        <button type="button" class="gallery-item gallery-item-video gallery-item-vertical" data-video-src="img/pitstop_greek/motion/pitstop_motion_armado.mp4">
+        <button type="button" class="gallery-item gallery-item-video gallery-item-vertical" data-video-src="02_Audiovisual/img/pitstop_greek/motion/pitstop_motion_armado.mp4">
           <span class="frame-video">
-            <video class="preview-video" src="img/pitstop_greek/motion/pitstop_motion_armado.mp4" poster="img/pitstop_greek/motion/posters/pitstop_motion_armado.jpg" preload="none" muted loop playsinline data-auto aria-label="PitStop Greek: motion «Así armamos tu vaso»"></video>
+            <video class="preview-video" src="02_Audiovisual/img/pitstop_greek/motion/pitstop_motion_armado.mp4" poster="02_Audiovisual/img/pitstop_greek/motion/posters/pitstop_motion_armado.jpg" preload="none" muted loop playsinline data-auto aria-label="PitStop Greek: motion «Así armamos tu vaso»"></video>
             <span class="video-tag" aria-hidden="true">PitStop Greek</span>
             <span class="video-play-icon" aria-hidden="true">▶</span>
           </span>
         </button>
-        <button type="button" class="gallery-item gallery-item-video gallery-item-vertical" data-video-src="img/pitstop_greek/motion/pitstop_motion_web_con_voz.mp4">
+        <button type="button" class="gallery-item gallery-item-video gallery-item-vertical" data-video-src="02_Audiovisual/img/pitstop_greek/motion/pitstop_motion_web_con_voz.mp4">
           <span class="frame-video">
-            <video class="preview-video" src="img/pitstop_greek/motion/pitstop_motion_web_con_voz.mp4" poster="img/pitstop_greek/motion/posters/pitstop_motion_web_con_voz.jpg" preload="none" muted loop playsinline data-auto aria-label="PitStop Greek: motion de la web y el pedido, con voz"></video>
+            <video class="preview-video" src="02_Audiovisual/img/pitstop_greek/motion/pitstop_motion_web_con_voz.mp4" poster="02_Audiovisual/img/pitstop_greek/motion/posters/pitstop_motion_web_con_voz.jpg" preload="none" muted loop playsinline data-auto aria-label="PitStop Greek: motion de la web y el pedido, con voz"></video>
             <span class="video-tag" aria-hidden="true">PitStop Greek</span>
             <span class="video-play-icon" aria-hidden="true">▶</span>
           </span>
         </button>
-        <button type="button" class="gallery-item gallery-item-video gallery-item-vertical" data-video-src="img/pitstop_greek/motion/pitstop_motion_productos.mp4">
+        <button type="button" class="gallery-item gallery-item-video gallery-item-vertical" data-video-src="02_Audiovisual/img/pitstop_greek/motion/pitstop_motion_productos.mp4">
           <span class="frame-video">
-            <video class="preview-video" src="img/pitstop_greek/motion/pitstop_motion_productos.mp4" poster="img/pitstop_greek/motion/posters/pitstop_motion_productos.jpg" preload="none" muted loop playsinline data-auto aria-label="PitStop Greek: motion de productos y sabores"></video>
+            <video class="preview-video" src="02_Audiovisual/img/pitstop_greek/motion/pitstop_motion_productos.mp4" poster="02_Audiovisual/img/pitstop_greek/motion/posters/pitstop_motion_productos.jpg" preload="none" muted loop playsinline data-auto aria-label="PitStop Greek: motion de productos y sabores"></video>
             <span class="video-tag" aria-hidden="true">PitStop Greek</span>
             <span class="video-play-icon" aria-hidden="true">▶</span>
           </span>
         </button>
-        <button type="button" class="gallery-item gallery-item-video gallery-item-vertical" data-video-src="img/pitstop_greek/motion/pitstop_motion_auto_f1.mp4">
+        <button type="button" class="gallery-item gallery-item-video gallery-item-vertical" data-video-src="02_Audiovisual/img/pitstop_greek/motion/pitstop_motion_auto_f1.mp4">
           <span class="frame-video">
-            <video class="preview-video" src="img/pitstop_greek/motion/pitstop_motion_auto_f1.mp4" poster="img/pitstop_greek/motion/posters/pitstop_motion_auto_f1.jpg" preload="none" muted loop playsinline data-auto aria-label="PitStop Greek: motion «A fondo», auto de Fórmula 1"></video>
+            <video class="preview-video" src="02_Audiovisual/img/pitstop_greek/motion/pitstop_motion_auto_f1.mp4" poster="02_Audiovisual/img/pitstop_greek/motion/posters/pitstop_motion_auto_f1.jpg" preload="none" muted loop playsinline data-auto aria-label="PitStop Greek: motion «A fondo», auto de Fórmula 1"></video>
             <span class="video-tag" aria-hidden="true">PitStop Greek</span>
             <span class="video-play-icon" aria-hidden="true">▶</span>
           </span>
         </button>
-        <button type="button" class="gallery-item gallery-item-video gallery-item-vertical" data-video-src="img/pitstop_greek/motion/pitstop_motion_ingredientes.mp4">
+        <button type="button" class="gallery-item gallery-item-video gallery-item-vertical" data-video-src="02_Audiovisual/img/pitstop_greek/motion/pitstop_motion_ingredientes.mp4">
           <span class="frame-video">
-            <video class="preview-video" src="img/pitstop_greek/motion/pitstop_motion_ingredientes.mp4" poster="img/pitstop_greek/motion/posters/pitstop_motion_ingredientes.jpg" preload="none" muted loop playsinline data-auto aria-label="PitStop Greek: motion de ingredientes «Una parada completa»"></video>
+            <video class="preview-video" src="02_Audiovisual/img/pitstop_greek/motion/pitstop_motion_ingredientes.mp4" poster="02_Audiovisual/img/pitstop_greek/motion/posters/pitstop_motion_ingredientes.jpg" preload="none" muted loop playsinline data-auto aria-label="PitStop Greek: motion de ingredientes «Una parada completa»"></video>
             <span class="video-tag" aria-hidden="true">PitStop Greek</span>
             <span class="video-play-icon" aria-hidden="true">▶</span>
           </span>
         </button>
-        <button type="button" class="gallery-item gallery-item-video gallery-item-vertical" data-video-src="img/pitstop_greek/motion/pitstop_logo_parada_en_pits.mp4">
+        <button type="button" class="gallery-item gallery-item-video gallery-item-vertical" data-video-src="02_Audiovisual/img/pitstop_greek/motion/pitstop_logo_parada_en_pits.mp4">
           <span class="frame-video">
-            <video class="preview-video" src="img/pitstop_greek/motion/pitstop_logo_parada_en_pits.mp4" poster="img/pitstop_greek/motion/posters/pitstop_logo_parada_en_pits.jpg" preload="none" muted loop playsinline data-auto aria-label="PitStop Greek: animación del logo «Parada en pits»"></video>
+            <video class="preview-video" src="02_Audiovisual/img/pitstop_greek/motion/pitstop_logo_parada_en_pits.mp4" poster="02_Audiovisual/img/pitstop_greek/motion/posters/pitstop_logo_parada_en_pits.jpg" preload="none" muted loop playsinline data-auto aria-label="PitStop Greek: animación del logo «Parada en pits»"></video>
             <span class="video-tag" aria-hidden="true">PitStop Greek</span>
             <span class="video-play-icon" aria-hidden="true">▶</span>
           </span>
         </button>
-        <button type="button" class="gallery-item gallery-item-video gallery-item-vertical" data-video-src="img/pitstop_greek/motion/pitstop_logo_arranque.mp4">
+        <button type="button" class="gallery-item gallery-item-video gallery-item-vertical" data-video-src="02_Audiovisual/img/pitstop_greek/motion/pitstop_logo_arranque.mp4">
           <span class="frame-video">
-            <video class="preview-video" src="img/pitstop_greek/motion/pitstop_logo_arranque.mp4" poster="img/pitstop_greek/motion/posters/pitstop_logo_arranque.jpg" preload="none" muted loop playsinline data-auto aria-label="PitStop Greek: animación del logo «Arranque»"></video>
+            <video class="preview-video" src="02_Audiovisual/img/pitstop_greek/motion/pitstop_logo_arranque.mp4" poster="02_Audiovisual/img/pitstop_greek/motion/posters/pitstop_logo_arranque.jpg" preload="none" muted loop playsinline data-auto aria-label="PitStop Greek: animación del logo «Arranque»"></video>
             <span class="video-tag" aria-hidden="true">PitStop Greek</span>
             <span class="video-play-icon" aria-hidden="true">▶</span>
           </span>
         </button>
-        <button type="button" class="gallery-item gallery-item-video" data-video-src="img/proyectos.md/Audio%20Visual/Motion%20Graphics/andresc_motion_v2.mp4">
+        <button type="button" class="gallery-item gallery-item-video" data-video-src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Motion%20Graphics/andresc_motion_v2.mp4">
           <span class="frame-video">
-            <video class="preview-video" src="img/proyectos.md/Audio%20Visual/Motion%20Graphics/andresc_motion_v2.mp4" poster="img/proyectos.md/Audio%20Visual/Motion%20Graphics/posters/andresc_motion_v2.jpg" preload="none" muted loop playsinline data-auto aria-label="Motion graphic de marca, versión 2 (2026)"></video>
+            <video class="preview-video" src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Motion%20Graphics/andresc_motion_v2.mp4" poster="02_Audiovisual/img/proyectos.md/Audio%20Visual/Motion%20Graphics/posters/andresc_motion_v2.jpg" preload="none" muted loop playsinline data-auto aria-label="Motion graphic de marca, versión 2 (2026)"></video>
             <span class="video-play-icon" aria-hidden="true">▶</span>
           </span>
         </button>
-        <button type="button" class="gallery-item gallery-item-video" data-video-src="img/proyectos.md/Audio%20Visual/Motion%20Graphics/andresc_motion_v1.mp4">
+        <button type="button" class="gallery-item gallery-item-video" data-video-src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Motion%20Graphics/andresc_motion_v1.mp4">
           <span class="frame-video">
-            <video class="preview-video" src="img/proyectos.md/Audio%20Visual/Motion%20Graphics/andresc_motion_v1.mp4" poster="img/proyectos.md/Audio%20Visual/Motion%20Graphics/posters/andresc_motion_v1.jpg" preload="none" muted loop playsinline data-auto aria-label="Motion graphic de marca, versión 1 (2026)"></video>
+            <video class="preview-video" src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Motion%20Graphics/andresc_motion_v1.mp4" poster="02_Audiovisual/img/proyectos.md/Audio%20Visual/Motion%20Graphics/posters/andresc_motion_v1.jpg" preload="none" muted loop playsinline data-auto aria-label="Motion graphic de marca, versión 1 (2026)"></video>
             <span class="video-play-icon" aria-hidden="true">▶</span>
           </span>
         </button>
-        <button type="button" class="gallery-item gallery-item-video" data-video-src="img/proyectos.md/Audio%20Visual/Motion%20Graphics/motion_pieza_01.mp4">
+        <button type="button" class="gallery-item gallery-item-video" data-video-src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Motion%20Graphics/motion_pieza_01.mp4">
           <span class="frame-video">
-            <video class="preview-video" src="img/proyectos.md/Audio%20Visual/Motion%20Graphics/motion_pieza_01.mp4" poster="img/proyectos.md/Audio%20Visual/Motion%20Graphics/posters/motion.jpg" preload="none" muted loop playsinline data-auto aria-label="Motion graphics: pieza 01"></video>
+            <video class="preview-video" src="02_Audiovisual/img/proyectos.md/Audio%20Visual/Motion%20Graphics/motion_pieza_01.mp4" poster="02_Audiovisual/img/proyectos.md/Audio%20Visual/Motion%20Graphics/posters/motion.jpg" preload="none" muted loop playsinline data-auto aria-label="Motion graphics: pieza 01"></video>
             <span class="video-play-icon" aria-hidden="true">▶</span>
           </span>
         </button>
-        <button type="button" class="gallery-item gallery-item-video" data-video-src="img/marca_proyectos/premiere.mp4">
+        <button type="button" class="gallery-item gallery-item-video" data-video-src="02_Audiovisual/img/marca_proyectos/premiere.mp4">
           <span class="frame-video">
-            <video class="preview-video" src="img/marca_proyectos/premiere.mp4" poster="img/marca_proyectos/premiere.jpg" preload="none" muted loop playsinline data-auto aria-label="Motion graphic de marca, edición en Premiere Pro"></video>
+            <video class="preview-video" src="02_Audiovisual/img/marca_proyectos/premiere.mp4" poster="02_Audiovisual/img/marca_proyectos/premiere.jpg" preload="none" muted loop playsinline data-auto aria-label="Motion graphic de marca, edición en Premiere Pro"></video>
             <span class="video-play-icon" aria-hidden="true">▶</span>
           </span>
         </button>
-        <button type="button" class="gallery-item gallery-item-video" data-video-src="img/marca_proyectos/el_corte.mp4">
+        <button type="button" class="gallery-item gallery-item-video" data-video-src="02_Audiovisual/img/marca_proyectos/el_corte.mp4">
           <span class="frame-video">
-            <video class="preview-video" src="img/marca_proyectos/el_corte.mp4" poster="img/marca_proyectos/el_corte.jpg" preload="none" muted loop playsinline data-auto aria-label="Animación del logo «El corte»"></video>
+            <video class="preview-video" src="02_Audiovisual/img/marca_proyectos/el_corte.mp4" poster="02_Audiovisual/img/marca_proyectos/el_corte.jpg" preload="none" muted loop playsinline data-auto aria-label="Animación del logo «El corte»"></video>
             <span class="video-play-icon" aria-hidden="true">▶</span>
           </span>
         </button>
-        <button type="button" class="gallery-item gallery-item-video" data-video-src="img/marca_proyectos/entrada.mp4">
+        <button type="button" class="gallery-item gallery-item-video" data-video-src="02_Audiovisual/img/marca_proyectos/entrada.mp4">
           <span class="frame-video">
-            <video class="preview-video" src="img/marca_proyectos/entrada.mp4" poster="img/marca_proyectos/entrada.jpg" preload="none" muted loop playsinline data-auto aria-label="Animación de entrada del portafolio"></video>
+            <video class="preview-video" src="02_Audiovisual/img/marca_proyectos/entrada.mp4" poster="02_Audiovisual/img/marca_proyectos/entrada.jpg" preload="none" muted loop playsinline data-auto aria-label="Animación de entrada del portafolio"></video>
             <span class="video-play-icon" aria-hidden="true">▶</span>
           </span>
         </button>
@@ -1003,81 +1137,69 @@
       <!-- PINTURA -->
       <div class="gallery-track gallery-track-pintura" id="galleryTrackPintura" hidden>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Arteplastico/Pintura/Barco.jpeg" alt="Pintura: Barco" loading="lazy"></span>
+          <span class="frame-photo"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Pintura/Barco.jpeg" alt="Pintura: Barco" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Arteplastico/Pintura/Bosque.jpeg" alt="Pintura: Bosque" loading="lazy"></span>
+          <span class="frame-photo"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Pintura/Bosque.jpeg" alt="Pintura: Bosque" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Arteplastico/Pintura/Caballo.jpeg" alt="Pintura: Caballo" loading="lazy"></span>
+          <span class="frame-photo"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Pintura/Caballo.jpeg" alt="Pintura: Caballo" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Arteplastico/Pintura/Carro.jpeg" alt="Pintura: Carro" loading="lazy"></span>
+          <span class="frame-photo"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Pintura/Carro.jpeg" alt="Pintura: Carro" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Arteplastico/Pintura/Cristo.jpeg" alt="Pintura: Cristo" loading="lazy"></span>
+          <span class="frame-photo"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Pintura/Cristo.jpeg" alt="Pintura: Cristo" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Arteplastico/Pintura/Fosforo.jpeg" alt="Pintura: Fósforo" loading="lazy"></span>
+          <span class="frame-photo"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Pintura/Fosforo.jpeg" alt="Pintura: Fósforo" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Arteplastico/Pintura/Lobo.jpeg" alt="Pintura: Lobo" loading="lazy"></span>
+          <span class="frame-photo"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Pintura/Manzana.jpeg" alt="Pintura: Manzana" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Arteplastico/Pintura/Manzana.jpeg" alt="Pintura: Manzana" loading="lazy"></span>
+          <span class="frame-photo"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Pintura/Memiran.jpeg" alt="Pintura: Memiran" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Arteplastico/Pintura/Memiran.jpeg" alt="Pintura: Memiran" loading="lazy"></span>
+          <span class="frame-photo"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Pintura/Naranja.jpeg" alt="Pintura: Naranja" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Arteplastico/Pintura/Naranja.jpeg" alt="Pintura: Naranja" loading="lazy"></span>
+          <span class="frame-photo"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Pintura/Pera.jpeg" alt="Pintura: Pera" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Arteplastico/Pintura/Pera.jpeg" alt="Pintura: Pera" loading="lazy"></span>
+          <span class="frame-photo"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Pintura/Pi%C3%B1a.jpeg" alt="Pintura: Piña" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Arteplastico/Pintura/Piña.jpeg" alt="Pintura: Piña" loading="lazy"></span>
-        </button>
-        <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Arteplastico/Pintura/Quiensoyyo.jpeg" alt="Pintura: Quién soy yo" loading="lazy"></span>
+          <span class="frame-photo"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Pintura/Quiensoyyo.jpeg" alt="Pintura: Quién soy yo" loading="lazy"></span>
         </button>
         <!-- Serie "Un bocado no hace daño" -->
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Arteplastico/Pintura/pintura_01.jpg" alt="Pintura: rostro con la boca goteando pintura de colores, serie 'Un bocado no hace daño'" loading="lazy"></span>
+          <span class="frame-photo"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Pintura/pintura_01.jpg" alt="Pintura: rostro con la boca goteando pintura de colores, serie 'Un bocado no hace daño'" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Arteplastico/Pintura/pintura_02.jpg" alt="Pintura: figura angustiada con maqueta de comida chatarra, serie 'Un bocado no hace daño'" loading="lazy"></span>
+          <span class="frame-photo"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Pintura/pintura_02.jpg" alt="Pintura: figura angustiada con maqueta de comida chatarra, serie 'Un bocado no hace daño'" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Arteplastico/Pintura/pintura_03.jpg" alt="Pintura: torso con pintura de colores cayendo desde la boca, serie 'Un bocado no hace daño'" loading="lazy"></span>
+          <span class="frame-photo"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Pintura/pintura_03.jpg" alt="Pintura: torso con pintura de colores cayendo desde la boca, serie 'Un bocado no hace daño'" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Arteplastico/Pintura/pintura_04.jpg" alt="Pintura: montaje completo de la exposición 'Un bocado no hace daño'" loading="lazy"></span>
+          <span class="frame-photo"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Pintura/pintura_04.jpg" alt="Pintura: montaje completo de la exposición 'Un bocado no hace daño'" loading="lazy"></span>
         </button>
       </div>
 
       <!-- IDENTIDAD VISUAL -->
       <div class="gallery-track gallery-track-identidad" id="galleryTrackIdentidad" hidden>
-        <button type="button" class="gallery-item gallery-item-video gallery-item-document" aria-label="Manual de marca PitStop Greek (58 páginas)" data-doc-pdf="img/marca_proyectos/manual_pitstop_greek.pdf"
-          data-doc-pages='["img/marca_proyectos/manual_pitstop_greek/pagina-01.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-02.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-03.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-04.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-05.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-06.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-07.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-08.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-09.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-10.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-11.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-12.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-13.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-14.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-15.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-16.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-17.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-18.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-19.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-20.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-21.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-22.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-23.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-24.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-25.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-26.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-27.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-28.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-29.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-30.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-31.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-32.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-33.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-34.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-35.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-36.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-37.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-38.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-39.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-40.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-41.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-42.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-43.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-44.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-45.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-46.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-47.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-48.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-49.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-50.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-51.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-52.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-53.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-54.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-55.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-56.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-57.jpg", "img/marca_proyectos/manual_pitstop_greek/pagina-58.jpg"]'>
+        <button type="button" class="gallery-item gallery-item-video gallery-item-document" aria-label="Manual de marca PitStop Greek (58 páginas)" data-doc-pdf="01_Diseno/img/marca_proyectos/manual_pitstop_greek.pdf"
+          data-doc-pages='["01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-01.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-02.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-03.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-04.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-05.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-06.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-07.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-08.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-09.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-10.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-11.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-12.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-13.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-14.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-15.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-16.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-17.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-18.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-19.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-20.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-21.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-22.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-23.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-24.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-25.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-26.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-27.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-28.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-29.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-30.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-31.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-32.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-33.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-34.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-35.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-36.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-37.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-38.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-39.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-40.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-41.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-42.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-43.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-44.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-45.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-46.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-47.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-48.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-49.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-50.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-51.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-52.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-53.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-54.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-55.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-56.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-57.jpg", "01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-58.jpg"]'>
           <span class="frame-video">
-            <img src="img/marca_proyectos/manual_pitstop_greek/pagina-01.jpg" alt="Manual de marca PitStop Greek (58 páginas)" loading="lazy">
+            <img src="01_Diseno/img/marca_proyectos/manual_pitstop_greek/pagina-01.jpg" alt="Manual de marca PitStop Greek (58 páginas)" loading="lazy">
             <span class="video-play-icon" aria-hidden="true">▶</span>
           </span>
         </button>
-        <button type="button" class="gallery-item gallery-item-video gallery-item-document" aria-label="Manual de marca andresc_productions (39 páginas)" data-doc-pdf="img/marca_proyectos/manual_de_marca.pdf"
-          data-doc-pages='["img/marca_proyectos/manual_de_marca/pagina-01.jpg", "img/marca_proyectos/manual_de_marca/pagina-02.jpg", "img/marca_proyectos/manual_de_marca/pagina-03.jpg", "img/marca_proyectos/manual_de_marca/pagina-04.jpg", "img/marca_proyectos/manual_de_marca/pagina-05.jpg", "img/marca_proyectos/manual_de_marca/pagina-06.jpg", "img/marca_proyectos/manual_de_marca/pagina-07.jpg", "img/marca_proyectos/manual_de_marca/pagina-08.jpg", "img/marca_proyectos/manual_de_marca/pagina-09.jpg", "img/marca_proyectos/manual_de_marca/pagina-10.jpg", "img/marca_proyectos/manual_de_marca/pagina-11.jpg", "img/marca_proyectos/manual_de_marca/pagina-12.jpg", "img/marca_proyectos/manual_de_marca/pagina-13.jpg", "img/marca_proyectos/manual_de_marca/pagina-14.jpg", "img/marca_proyectos/manual_de_marca/pagina-15.jpg", "img/marca_proyectos/manual_de_marca/pagina-16.jpg", "img/marca_proyectos/manual_de_marca/pagina-17.jpg", "img/marca_proyectos/manual_de_marca/pagina-18.jpg", "img/marca_proyectos/manual_de_marca/pagina-19.jpg", "img/marca_proyectos/manual_de_marca/pagina-20.jpg", "img/marca_proyectos/manual_de_marca/pagina-21.jpg", "img/marca_proyectos/manual_de_marca/pagina-22.jpg", "img/marca_proyectos/manual_de_marca/pagina-23.jpg", "img/marca_proyectos/manual_de_marca/pagina-24.jpg", "img/marca_proyectos/manual_de_marca/pagina-25.jpg", "img/marca_proyectos/manual_de_marca/pagina-26.jpg", "img/marca_proyectos/manual_de_marca/pagina-27.jpg", "img/marca_proyectos/manual_de_marca/pagina-28.jpg", "img/marca_proyectos/manual_de_marca/pagina-29.jpg", "img/marca_proyectos/manual_de_marca/pagina-30.jpg", "img/marca_proyectos/manual_de_marca/pagina-31.jpg", "img/marca_proyectos/manual_de_marca/pagina-32.jpg", "img/marca_proyectos/manual_de_marca/pagina-33.jpg", "img/marca_proyectos/manual_de_marca/pagina-34.jpg", "img/marca_proyectos/manual_de_marca/pagina-35.jpg", "img/marca_proyectos/manual_de_marca/pagina-36.jpg", "img/marca_proyectos/manual_de_marca/pagina-37.jpg", "img/marca_proyectos/manual_de_marca/pagina-38.jpg", "img/marca_proyectos/manual_de_marca/pagina-39.jpg"]'>
+        <button type="button" class="gallery-item gallery-item-video gallery-item-document" aria-label="Manual de marca andresc_productions (39 páginas)" data-doc-pdf="01_Diseno/img/marca_proyectos/manual_de_marca.pdf"
+          data-doc-pages='["01_Diseno/img/marca_proyectos/manual_de_marca/pagina-01.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-02.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-03.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-04.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-05.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-06.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-07.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-08.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-09.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-10.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-11.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-12.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-13.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-14.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-15.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-16.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-17.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-18.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-19.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-20.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-21.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-22.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-23.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-24.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-25.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-26.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-27.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-28.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-29.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-30.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-31.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-32.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-33.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-34.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-35.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-36.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-37.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-38.jpg", "01_Diseno/img/marca_proyectos/manual_de_marca/pagina-39.jpg"]'>
           <span class="frame-video">
-            <img src="img/marca_proyectos/manual_de_marca/pagina-01.jpg" alt="Manual de marca andresc_productions (39 páginas)" loading="lazy">
-            <span class="video-play-icon" aria-hidden="true">▶</span>
-          </span>
-        </button>
-        <button type="button" class="gallery-item gallery-item-video gallery-item-document"
-          aria-label="Ver el manual de marca completo"
-          data-doc-pdf="img/proyectos.md/Dise%C3%B1os/Identidad%20visual/manual_sweet_cookies.pdf"
-          data-doc-pages='["img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-01.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-04.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-11.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-12.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-13.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-14.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-15.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-17.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-18.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-19.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-21.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-22.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-23.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-31.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-33.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-34.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-35.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-37.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-40.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-42.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-43.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-44.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-45.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-47.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-48.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-49.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-50.jpg","img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-51.jpg"]'>
-          <span class="frame-video">
-            <img src="img/proyectos.md/Dise%C3%B1os/Identidad%20visual/paginas/pagina-01.jpg" alt="Manual de marca: portada" loading="lazy">
+            <img src="01_Diseno/img/marca_proyectos/manual_de_marca/pagina-01.jpg" alt="Manual de marca andresc_productions (39 páginas)" loading="lazy">
             <span class="video-play-icon" aria-hidden="true">▶</span>
           </span>
         </button>
@@ -1086,34 +1208,34 @@
       <!-- PUBLICITARIO -->
       <div class="gallery-track gallery-track-publicitario" id="galleryTrackPublicitario" hidden>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/marca_proyectos/post_00_toda_idea.jpg" alt="Post: Toda idea merece un buen corte." loading="lazy"></span>
+          <span class="frame-photo"><img src="01_Diseno/img/marca_proyectos/post_00_toda_idea.jpg" alt="Post: Toda idea merece un buen corte." loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Dise%C3%B1os/Publicidad/feed_01_diseno.jpg" alt="Post 01 · Diseño: Cada línea tiene una razón" loading="lazy"></span>
+          <span class="frame-photo"><img src="01_Diseno/img/proyectos.md/Dise%C3%B1os/Publicidad/feed_01_diseno.jpg" alt="Post 01 · Diseño: Cada línea tiene una razón" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Dise%C3%B1os/Publicidad/feed_02_audiovisual.jpg" alt="Post 02 · Audiovisual: Cada cuadro cuenta" loading="lazy"></span>
+          <span class="frame-photo"><img src="01_Diseno/img/proyectos.md/Dise%C3%B1os/Publicidad/feed_02_audiovisual.jpg" alt="Post 02 · Audiovisual: Cada cuadro cuenta" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Dise%C3%B1os/Publicidad/feed_03_arte.jpg" alt="Post 03 · Arte: Lo hecho a mano no se repite" loading="lazy"></span>
+          <span class="frame-photo"><img src="01_Diseno/img/proyectos.md/Dise%C3%B1os/Publicidad/feed_03_arte.jpg" alt="Post 03 · Arte: Lo hecho a mano no se repite" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Diseños/Publicidad/feed_ig_01.webp" alt="Publicidad 1" loading="lazy"></span>
+          <span class="frame-photo"><img src="01_Diseno/media/publicidad/feed_ig_01.webp" alt="Publicidad 1" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Diseños/Publicidad/yoads.jpeg" alt="Publicidad 2" loading="lazy"></span>
+          <span class="frame-photo"><img src="01_Diseno/img/proyectos.md/Dise%C3%B1os/Publicidad/yoads.jpeg" alt="Publicidad 2" loading="lazy"></span>
         </button>
       </div>
 
       <!-- INFORMATIVO -->
       <div class="gallery-track gallery-track-informativo" id="galleryTrackInformativo" hidden>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Diseños/Informativo/yosena.jpeg" alt="Informativo 1" loading="lazy"></span>
+          <span class="frame-photo"><img src="01_Diseno/img/proyectos.md/Dise%C3%B1os/Informativo/yosena.jpeg" alt="Informativo 1" loading="lazy"></span>
         </button>
-        <button type="button" class="gallery-item gallery-item-video gallery-item-document" aria-label="Manual del sitio web en WordPress (92 páginas)" data-doc-pdf="img/marca_proyectos/manual_wordpress.pdf"
-          data-doc-pages='["img/marca_proyectos/manual_wordpress/pagina-01.jpg", "img/marca_proyectos/manual_wordpress/pagina-02.jpg", "img/marca_proyectos/manual_wordpress/pagina-04.jpg", "img/marca_proyectos/manual_wordpress/pagina-07.jpg", "img/marca_proyectos/manual_wordpress/pagina-08.jpg", "img/marca_proyectos/manual_wordpress/pagina-10.jpg", "img/marca_proyectos/manual_wordpress/pagina-13.jpg", "img/marca_proyectos/manual_wordpress/pagina-17.jpg", "img/marca_proyectos/manual_wordpress/pagina-19.jpg", "img/marca_proyectos/manual_wordpress/pagina-23.jpg", "img/marca_proyectos/manual_wordpress/pagina-26.jpg", "img/marca_proyectos/manual_wordpress/pagina-31.jpg", "img/marca_proyectos/manual_wordpress/pagina-35.jpg", "img/marca_proyectos/manual_wordpress/pagina-38.jpg", "img/marca_proyectos/manual_wordpress/pagina-40.jpg", "img/marca_proyectos/manual_wordpress/pagina-46.jpg", "img/marca_proyectos/manual_wordpress/pagina-49.jpg", "img/marca_proyectos/manual_wordpress/pagina-55.jpg", "img/marca_proyectos/manual_wordpress/pagina-57.jpg", "img/marca_proyectos/manual_wordpress/pagina-63.jpg", "img/marca_proyectos/manual_wordpress/pagina-64.jpg", "img/marca_proyectos/manual_wordpress/pagina-72.jpg", "img/marca_proyectos/manual_wordpress/pagina-75.jpg", "img/marca_proyectos/manual_wordpress/pagina-82.jpg"]'>
+        <button type="button" class="gallery-item gallery-item-video gallery-item-document" aria-label="Manual del sitio web en WordPress (92 páginas)" data-doc-pdf="01_Diseno/img/marca_proyectos/manual_wordpress.pdf"
+          data-doc-pages='["01_Diseno/img/marca_proyectos/manual_wordpress/pagina-01.jpg", "01_Diseno/img/marca_proyectos/manual_wordpress/pagina-02.jpg", "01_Diseno/img/marca_proyectos/manual_wordpress/pagina-04.jpg", "01_Diseno/img/marca_proyectos/manual_wordpress/pagina-07.jpg", "01_Diseno/img/marca_proyectos/manual_wordpress/pagina-08.jpg", "01_Diseno/img/marca_proyectos/manual_wordpress/pagina-10.jpg", "01_Diseno/img/marca_proyectos/manual_wordpress/pagina-13.jpg", "01_Diseno/img/marca_proyectos/manual_wordpress/pagina-17.jpg", "01_Diseno/img/marca_proyectos/manual_wordpress/pagina-19.jpg", "01_Diseno/img/marca_proyectos/manual_wordpress/pagina-23.jpg", "01_Diseno/img/marca_proyectos/manual_wordpress/pagina-26.jpg", "01_Diseno/img/marca_proyectos/manual_wordpress/pagina-31.jpg", "01_Diseno/img/marca_proyectos/manual_wordpress/pagina-35.jpg", "01_Diseno/img/marca_proyectos/manual_wordpress/pagina-38.jpg", "01_Diseno/img/marca_proyectos/manual_wordpress/pagina-40.jpg", "01_Diseno/img/marca_proyectos/manual_wordpress/pagina-46.jpg", "01_Diseno/img/marca_proyectos/manual_wordpress/pagina-49.jpg", "01_Diseno/img/marca_proyectos/manual_wordpress/pagina-55.jpg", "01_Diseno/img/marca_proyectos/manual_wordpress/pagina-57.jpg", "01_Diseno/img/marca_proyectos/manual_wordpress/pagina-63.jpg", "01_Diseno/img/marca_proyectos/manual_wordpress/pagina-64.jpg", "01_Diseno/img/marca_proyectos/manual_wordpress/pagina-72.jpg", "01_Diseno/img/marca_proyectos/manual_wordpress/pagina-75.jpg", "01_Diseno/img/marca_proyectos/manual_wordpress/pagina-82.jpg"]'>
           <span class="frame-video">
-            <img src="img/marca_proyectos/manual_wordpress/pagina-01.jpg" alt="Manual del sitio web en WordPress (92 páginas)" loading="lazy">
+            <img src="01_Diseno/img/marca_proyectos/manual_wordpress/pagina-01.jpg" alt="Manual del sitio web en WordPress (92 páginas)" loading="lazy">
             <span class="video-play-icon" aria-hidden="true">▶</span>
           </span>
         </button>
@@ -1122,29 +1244,29 @@
       <!-- PERSONAJES -->
       <div class="gallery-track gallery-track-personajes-diseno" id="galleryTrackPersonajesDiseno" hidden>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Diseños/Personajes/personaje_color.webp" alt="Personajes 1" loading="lazy"></span>
+          <span class="frame-photo"><img src="01_Diseno/media/personajes/personaje_color.webp" alt="Personajes 1" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Diseños/Personajes/personaje_turnaround.jpg" alt="Personajes 2: turnaround" loading="lazy"></span>
+          <span class="frame-photo"><img src="01_Diseno/img/proyectos.md/Dise%C3%B1os/Personajes/personaje_turnaround.jpg" alt="Personajes 2: turnaround" loading="lazy"></span>
         </button>
       </div>
 
       <!-- ESCENARIO -->
       <div class="gallery-track gallery-track-escenario" id="galleryTrackEscenario" hidden>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Arteplastico/Escenario/abuelo.png" alt="Escenario: Abuelo" loading="lazy"></span>
+          <span class="frame-photo"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Escenario/abuelo.png" alt="Escenario: Abuelo" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Arteplastico/Escenario/gato.jpeg" alt="Escenario: Gato" loading="lazy"></span>
+          <span class="frame-photo"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Escenario/gato.jpeg" alt="Escenario: Gato" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Arteplastico/Escenario/mapache.jpeg" alt="Escenario: Mapache" loading="lazy"></span>
+          <span class="frame-photo"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Escenario/mapache.jpeg" alt="Escenario: Mapache" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Arteplastico/Escenario/escenario_01.jpg" alt="Escenario: diorama, vista 1" loading="lazy"></span>
+          <span class="frame-photo"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Escenario/escenario_01.jpg" alt="Escenario: diorama, vista 1" loading="lazy"></span>
         </button>
         <button type="button" class="gallery-item">
-          <span class="frame-photo"><img src="img/proyectos.md/Arteplastico/Escenario/escenario_02.jpg" alt="Escenario: diorama, vista 2" loading="lazy"></span>
+          <span class="frame-photo"><img src="03_Arte_plastico/img/proyectos.md/Arteplastico/Escenario/escenario_02.jpg" alt="Escenario: diorama, vista 2" loading="lazy"></span>
         </button>
       </div>
       <button type="button" class="nav-arrow gallery-scroll-next" aria-label="Desplazar a la derecha">›</button>
@@ -1168,17 +1290,18 @@
     <button type="button" class="gallery-close gallery-lb-close" id="galleryLightboxClose" aria-label="Cerrar vista ampliada">✕</button>
   </div>
 
-  <script src="legal/consentimiento.js?v=20261106a" defer></script>
-  <script src="script.js?v=20261112q" defer></script>
-  <script src="skills-rotator.js?v=20261004a" defer></script>
-  <script src="animaciones.js?v=20261004a" defer></script>
-  <script src="seguridad/seguridad.js?v=20261004a" defer></script>
-  <script src="marca.js?v=20261104a" defer></script>
+  <script src="recursos/legal/consentimiento.js?v=20261106a" defer></script>
+  <script src="recursos/script.js?v=20261112q" defer></script>
+  <script src="recursos/skills-rotator.js?v=20261004a" defer></script>
+  <script src="recursos/animaciones.js?v=20261004a" defer></script>
+  <script src="recursos/seguridad/seguridad.js?v=20261004a" defer></script>
+  <script src="recursos/marca.js?v=20261104a" defer></script>
 <div id="hvVisor" class="hv-visor" hidden role="dialog" aria-modal="true" aria-label="Hoja de vida">
   <div class="hv-barra"><span>Hoja de vida · Andrés Caicedo</span><button type="button" class="hv-cerrar" aria-label="Cerrar">✕</button></div>
   <div class="hv-hoja"><img alt="Hoja de vida de Andrés Caicedo" decoding="async"></div>
   <p class="hv-nota">¿La necesitas en PDF? Escríbeme por WhatsApp o correo y te la envío.</p>
 </div>
-<script src="hoja-vida.js?v=1" defer></script>
+<script src="recursos/hoja-vida.js?v=1" defer></script>
+<script src="recursos/juegos.js?v=1" defer></script>
 </body>
 </html>

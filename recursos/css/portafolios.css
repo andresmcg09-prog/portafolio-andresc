@@ -1,0 +1,13 @@
+/* andresc_productions · 4 portafolios */
+.caminos-4 .caminos-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+#otros .caminos-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 1100px) { .caminos-4 .caminos-grid, #otros .caminos-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .caminos-4 .caminos-grid, #otros .caminos-grid { grid-template-columns: 1fr; } }
+.nav-dropdown-menu a[aria-current="page"] { color: var(--m-terra); }
+.juegos-saltos { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.4rem; }
+.juegos-saltos a { font: 600 .72rem/1 var(--m-letra); letter-spacing: .16em; text-transform: uppercase; padding: .7rem 1rem; border: 1px solid var(--m-texto); color: var(--m-texto); text-decoration: none; }
+.juegos-saltos a:hover { background: var(--m-texto); color: var(--m-fondo); }
+.juegos-grupo { margin-top: 4.5rem; scroll-margin-top: 6rem; }
+.juegos-grupo-cabeza { margin-bottom: 1.6rem; }
+.juegos-grupo-titulo { font: 700 clamp(1.6rem, 3vw, 2.4rem)/1.05 var(--m-letra); letter-spacing: -.03em; margin: .6rem 0 .5rem; color: var(--m-texto); }
+a.juego-portada { display: block; }

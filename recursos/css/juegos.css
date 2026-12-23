@@ -1,0 +1,55 @@
+/* ══════════════════════════════════════════════════════════════
+   andresc_productions · Trabajo 04 · Juegos interactivos
+   ══════════════════════════════════════════════════════════════ */
+.juegos { padding: 8rem clamp(1.2rem, 5vw, 5rem); background: var(--m-fondo-2); border-top: 1px solid var(--m-linea); position: relative; }
+.juegos .m-cabeza { max-width: 52rem; }
+.juegos-intro { font-size: 1.05rem; line-height: 1.6; color: var(--m-texto-suave); max-width: 40rem; }
+.juegos-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.2rem; border-top: 1px solid var(--m-texto); padding-top: 2.6rem; }
+.juego { display: flex; flex-direction: column; background: var(--m-fondo); border: 1px solid var(--m-linea); transition: transform .35s var(--m-curva-salida), box-shadow .35s var(--m-curva-salida); }
+.juego:hover { transform: translateY(-4px); box-shadow: 0 24px 40px -28px rgba(46,32,22,.45); }
+.juego-portada { position: relative; display: block; width: 100%; aspect-ratio: 16 / 10; overflow: hidden; border: 0; padding: 0; cursor: pointer; background: var(--m-crema-2); }
+.juego-portada img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; transition: transform .6s var(--m-curva-salida); }
+.juego:hover .juego-portada img { transform: scale(1.035); }
+.juego-portada::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(46,32,22,0) 55%, rgba(46,32,22,.55)); }
+.juego-play { position: absolute; left: 1.1rem; bottom: 1rem; z-index: 2; display: inline-flex; align-items: center; gap: .55rem; padding: .6rem 1rem; background: var(--m-terra); color: var(--m-crema); font: 600 .74rem/1 var(--m-letra); letter-spacing: .14em; text-transform: uppercase; }
+.juego-play svg { width: .8rem; height: .8rem; fill: currentColor; }
+.juego-cuerpo { display: flex; flex-direction: column; gap: .8rem; padding: 1.6rem 1.6rem 1.8rem; flex: 1; }
+.juego-meta { display: flex; align-items: center; gap: .9rem; font: 600 .7rem/1 var(--m-letra); letter-spacing: .2em; text-transform: uppercase; color: var(--m-terra); }
+.juego-meta .juego-num { color: var(--m-texto-suave); }
+.juego-nombre { font: 700 clamp(1.5rem, 2.4vw, 2rem)/1.05 var(--m-letra); letter-spacing: -.03em; color: var(--m-texto); margin: 0; }
+.juego-desc { font-size: .98rem; line-height: 1.55; color: var(--m-texto-suave); margin: 0; }
+.juego-tags { display: flex; flex-wrap: wrap; gap: .45rem; list-style: none; margin: .2rem 0 0; padding: 0; }
+.juego-tags li { font: 500 .74rem/1 var(--m-letra); padding: .45rem .7rem; border: 1px solid var(--m-linea); color: var(--m-texto); }
+.juego-acciones { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: auto; padding-top: .8rem; }
+.juego-acciones .m-boton { padding: .85rem 1.3rem; }
+.juego-acciones .m-boton-linea { color: var(--m-texto); background: transparent; }
+.juego-acciones .m-boton-linea:hover { background: var(--m-texto); color: var(--m-fondo); }
+.juegos-nota { margin-top: 2.4rem; font-size: .85rem; color: var(--m-texto-suave); max-width: 46rem; line-height: 1.55; }
+
+/* ── visor del juego ── */
+.jv { position: fixed; inset: 0; z-index: 2147483000; display: flex; flex-direction: column; background: var(--m-cafe); }
+.jv[hidden] { display: none; }
+.jv-barra { display: flex; align-items: center; gap: .8rem; padding: .6rem clamp(.7rem, 2vw, 1.4rem); background: var(--m-cafe); color: var(--m-crema); border-bottom: 2px solid var(--m-terra); min-height: 3.2rem; }
+.jv-titulo { font: 700 1rem/1.1 var(--m-letra); letter-spacing: -.01em; flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.jv-titulo small { font-weight: 500; color: var(--m-terra-claro); margin-left: .6rem; letter-spacing: .12em; text-transform: uppercase; font-size: .66rem; }
+.jv-btn { display: inline-flex; align-items: center; gap: .45rem; padding: .55rem .8rem; border: 1px solid rgba(244,236,221,.35); background: transparent; color: var(--m-crema); font: 600 .7rem/1 var(--m-letra); letter-spacing: .12em; text-transform: uppercase; cursor: pointer; text-decoration: none; }
+.jv-btn:hover { background: var(--m-crema); color: var(--m-cafe); }
+.jv-btn svg { width: .95rem; height: .95rem; stroke: currentColor; fill: none; stroke-width: 2; }
+.jv-cerrar { background: var(--m-terra); border-color: var(--m-terra); }
+.jv-zona { position: relative; flex: 1; background: #fff; }
+.jv-zona iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; background: #fff; }
+.jv-cargando { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; background: var(--m-crema); color: var(--m-cafe); font: 600 .8rem var(--m-letra); letter-spacing: .2em; text-transform: uppercase; transition: opacity .4s; }
+.jv-cargando i { width: 9rem; height: 3px; background: var(--m-crema-2); overflow: hidden; position: relative; }
+.jv-cargando i::after { content: ""; position: absolute; inset: 0; width: 40%; background: var(--m-terra); animation: jvBarra 1.1s var(--m-curva-corte) infinite; }
+@keyframes jvBarra { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+.jv-cargando.listo { opacity: 0; pointer-events: none; }
+body.jv-abierto { overflow: hidden; }
+
+@media (max-width: 980px) { .juegos-grid { grid-template-columns: 1fr; } }
+@media (max-width: 760px) {
+  .juegos { padding: 5.5rem 1.2rem; }
+  .juego-cuerpo { padding: 1.3rem 1.2rem 1.5rem; }
+  .jv-btn span { display: none; }
+  .jv-titulo small { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .juego, .juego-portada img { transition: none; } }
